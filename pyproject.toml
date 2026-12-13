@@ -1,0 +1,8 @@
+[project]
+name = "sopro"
+version = "0.1.0"
+requires-python = ">=3.12,<3.14"
+dependencies = ["numpy", "scipy", "soundfile", "safetensors", "huggingface-hub", "kokoro-onnx", "espeakng-loader", "num2words", "tokenizers"]
+[project.optional-dependencies]
+lab = ["mlx-whisper==0.4.3", "onnx", "mlx", "pytest", "ruff", "praat-parselmouth"]
+expressivo = ["mlx-audio==0.6.10"]

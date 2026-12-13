@@ -1,0 +1,62 @@
+{
+  "classes": [
+    "natural",
+    "alegre",
+    "calma",
+    "surpresa",
+    "triste",
+    "empolgada"
+  ],
+  "confusion": {
+    "natural": [
+      6,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "alegre": [
+      1,
+      7,
+      0,
+      0,
+      0,
+      0
+    ],
+    "calma": [
+      2,
+      0,
+      5,
+      0,
+      1,
+      0
+    ],
+    "surpresa": [
+      2,
+      0,
+      0,
+      6,
+      0,
+      0
+    ],
+    "triste": [
+      1,
+      0,
+      1,
+      0,
+      6,
+      0
+    ],
+    "empolgada": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      5
+    ]
+  },
+  "correct": 35,
+  "n": 48
+}

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4eb">
+  <title>Sopro · Escuta às cegas — Vogal Lab</title>
+  <link rel="icon" href="/logo.png">
+  <link rel="stylesheet" href="/studio.css">
+  <style>
+    [hidden] { display: none !important; }
+    body { width: min(94%, 915px); }
+    a { color: inherit; text-underline-offset: 4px; }
+    header a { padding: 8px 0; }
+    .intro { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: clamp(22px, 4vh, 42px) 0; }
+    h1 { font-size: clamp(46px, 7.8vw, 86px); letter-spacing: -.069em; margin: 0 0 .08em; }
+    .intro p { max-width: 330px; font-size: .95rem; margin: 0; color: var(--muted); }
+    .meter { width: 33%; background: var(--line); height: 5px; border-radius: 5px; overflow: hidden; }
+    #fill { height: 100%; background: var(--orange); }
+    .index { font: .83rem var(--mono); color: var(--muted); }
+    #context { margin: 26px 0 0; font-weight: 600; color: #514f81; }
+    #context::first-letter { text-transform: uppercase; }
+    blockquote { font: 400 clamp(23px, 3.2vw, 33px)/1.23 var(--serif); letter-spacing: -.027em; margin: 9px 0 27px; text-wrap: pretty; }
+    .pair, .choices { display: grid; gap: 14px; grid-template-columns: 1fr 1fr; }
+    .listen { gap: 15px; border: 1px solid var(--line); border-radius: 16px; padding: 18px; text-align: left; }
+    .listen:hover, .listen.playing { border-color: var(--ink); }
+    .listen .disc { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; color: #fff; background: var(--ink); }
+    .listen.playing .disc { background: var(--orange); color: var(--ink); }
+    .listen svg { fill: currentColor; stroke: none; }
+    .listen:not(.playing) .pause, .playing .start { display: none; }
+    .label { flex: 1; }
+    .label b { font-size: 1rem; letter-spacing: -.03em; }
+    .label small { color: var(--muted); font-size: .78rem; }
+    .bars { margin-top: 9px; display: flex; gap: 2px; align-items: center; height: 16px; }
+    .bars i { border-radius: 3px; flex: 1; background: #d0cedb; }
+    .bars .passed { background: var(--orange); }
+    .question { background: var(--ink); color: var(--card); padding-block: 25px; }
+    h2 { margin: 0; font-size: 1.18rem; letter-spacing: -.02em; font-weight: 550; }
+    .choices { margin-top: 17px; grid-template-columns: repeat(3, 1fr); }
+    .choices button, #save { border: 1px solid #c2bed5; padding: 13px 5px; border-radius: 12px; }
+    .choices button:enabled:hover, #save { background: var(--orange); color: var(--ink); border-color: var(--orange); font-weight: 600; }
+    .choices button:focus-visible { outline-color: #ffb9a8; }
+    #help { font-size: .88rem; color: #d6d4ec; margin: 7px 0 0; }
+    #save { padding-inline: 24px; }
+    #done { border-top: 5px solid var(--orange); }
+    #done h2 { font: 400 2.5rem/1.1 var(--serif); letter-spacing: -.045em; }
+    footer { gap: 12px; margin: 14px 2px; color: var(--muted); font-size: .84rem; }
+    #restart { flex-shrink: 0; text-decoration: underline; text-underline-offset: 4px; }
+    @media (max-width: 710px) {
+      body { max-width: 530px; }
+      .intro { display: block; padding: 18px 0; }
+      .intro p { font-size: .88rem; max-width: none; }
+      .pair { grid-template-columns: 1fr; }
+      .listen { padding: 11px 14px; gap: 12px; }
+      .listen .disc { width: 40px; height: 40px; }
+      .bars { margin-top: 4px; }
+      blockquote { margin-bottom: 18px; }
+      #context { margin-top: 16px; }
+      h2 { font-size: 1.03rem; }
+      .pair, .choices { gap: 8px; }
+      .choices button { font-size: .875rem; }
+      .question { padding-block: 19px; }
+    }
+  </style>
+  <script defer src="/listening/test.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="/logo.png" width="34" height="34" alt="">Vogal Lab</div>
+    <span class="locale">Sopro · Português do Brasil</span>
+    <a href="/">Voltar ao estúdio</a>
+  </header>
+  <main>
+    <div class="intro">
+      <h1>De ouvido<span>.</span></h1>
+      <p>Compare duas leituras sintéticas da mesma frase às cegas. Se puder, use fones de ouvido e mantenha o volume constante.</p>
+    </div>
+    <noscript>Ative o JavaScript para ouvir e votar.</noscript>
+    <div id="trial" class="studio" hidden>
+      <section aria-labelledby="context">
+        <div class="row index">
+          <span id="progress" aria-live="polite"></span>
+          <div class="meter" aria-hidden="true"><div id="fill"></div></div>
+        </div>
+        <p id="context" tabindex="-1"></p>
+        <blockquote id="line"></blockquote>
+        <div class="pair"></div>
+      </section>
+      <section class="question" aria-labelledby="question">
+        <h2 id="question">Qual leitura soa mais natural para essa emoção?</h2>
+        <p id="help" role="status"></p>
+        <div class="choices">
+          <button disabled value="A">Leitura A</button>
+          <button disabled value="tie">Empate</button>
+          <button disabled value="B">Leitura B</button>
+        </div>
+      </section>
+    </div>
+    <section id="done" class="studio" hidden>
+      <h2 tabindex="-1">Escuta concluída.</h2>
+      <p id="summary"></p>
+      <button id="save">Baixar respostas em JSON ↓</button>
+    </section>
+    <p id="error" role="alert"></p>
+    <footer class="row">
+      <span id="storage">Suas respostas ficam neste navegador.</span>
+      <button id="restart" class="quiet" hidden>Nova escuta</button>
+    </footer>
+  </main>
+  <template id="player">
+    <button class="listen">
+      <span class="disc" aria-hidden="true">
+        <svg class="start" viewBox="0 0 24 24"><path d="m7 4 13 8-13 8z"/></svg>
+        <svg class="pause" viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+      </span>
+      <span class="label">
+        <span class="row"><b></b><small></small></span>
+        <span class="bars" aria-hidden="true"></span>
+      </span>
+    </button>
+  </template>
+</body>
+</html>

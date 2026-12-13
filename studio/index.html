@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4eb">
+  <title>Sopro · Estúdio de voz — Vogal Lab</title>
+  <link rel="icon" href="/logo.png">
+  <link rel="stylesheet" href="/studio.css">
+  <script defer src="/studio.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="/logo.png" width="34" height="34" alt="">Vogal Lab</div>
+    <span class="locale">Português do Brasil</span>
+    <span class="local">Síntese local</span>
+  </header>
+  <main>
+    <div class="masthead">
+      <h1>Sopro<span>.</span></h1>
+      <svg id="ribbon" aria-hidden="true" viewBox="0 0 750 170" preserveAspectRatio="none"></svg>
+    </div>
+    <noscript>Ative o JavaScript para usar o estúdio de voz.</noscript>
+    <div class="studio">
+      <form id="studio">
+        <section class="editor" aria-labelledby="script-label">
+          <div class="row">
+            <label id="script-label" for="script">Texto para narração</label>
+            <button id="clear" type="button" class="quiet">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16m-5 0V4H9v3m-3 0 1 13h10l1-13M10 11v5m4-5v5"/></svg>
+              Limpar
+            </button>
+          </div>
+          <textarea id="script" placeholder="Digite ou cole seu texto aqui…" required maxlength="1800" aria-describedby="count overflow" spellcheck="true">Antes que o café esfrie, abre a janela. Escuta só. Depois de três dias de chuva, o primeiro som da manhã foi um passarinho ensaiando uma música nova.</textarea>
+          <div class="row">
+            <button type="button" id="example" class="quiet">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h2c6 0 8 12 13 12h3m-3-3 3 3-3 3M3 18h2c2 0 3-1 5-3.5M14 9.5C15 8 16 6 18 6h3m-3-3 3 3-3 3"/></svg>
+              Outro exemplo
+            </button>
+            <span id="count"></span>
+          </div>
+          <p id="overflow" role="alert"></p>
+          <fieldset class="emotions">
+            <legend>Emoção</legend>
+            <label class="auto">
+              <input type="radio" name="emotion" value="auto" checked>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3Q10 13 2 13Q10 13 10 22Q10 13 18 13Q10 13 10 3ZM18 2V8M15 5H21"/></svg>
+              Automática
+            </label>
+            <div class="moods">
+              <label>
+                <input type="radio" name="emotion" value="natural">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 9v1m6-1v1M9 15q3 1.5 6 0"/></svg>
+                Natural
+              </label>
+              <label>
+                <input type="radio" name="emotion" value="alegre">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 9v1m6-1v1M8 14q4 6 8 0"/></svg>
+                Alegre
+              </label>
+              <label>
+                <input type="radio" name="emotion" value="calma">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7 9q1.5 2 3 0m4 0q1.5 2 3 0M9 15q3 2 6 0"/></svg>
+                Calma
+              </label>
+              <label>
+                <input type="radio" name="emotion" value="surpresa">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 8v2m6-2v2"/><ellipse cx="12" cy="15.5" rx="2" ry="2.5"/></svg>
+                Surpresa
+              </label>
+              <label>
+                <input type="radio" name="emotion" value="triste">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 10v1m6-1v1M9 17q3-4 6 0"/></svg>
+                Triste
+              </label>
+              <label>
+                <input type="radio" name="emotion" value="empolgada">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7 10q1.5-3 3 0m4 0q1.5-3 3 0M7.5 13h9q-1.5 5-4.5 5t-4.5-5Z"/></svg>
+                Empolgada
+              </label>
+            </div>
+          </fieldset>
+        </section>
+        <section class="settings" aria-label="Opções de narração">
+          <fieldset>
+            <legend>Voz</legend>
+            <label class="speaker">
+              <input type="radio" name="voice" value="luma" checked>
+              <svg class="luma" aria-hidden="true" viewBox="0 0 44 44">
+                <path d="M8 22h5q3 0 5-10t5 10 5 10 5-10h3"/>
+                <path d="M8 22h3q2 0 4-7t5 7 5 7 5-7h6"/>
+              </svg>
+              <span>Luma<small>Feminina</small></span>
+            </label>
+            <label class="speaker">
+              <input type="radio" name="voice" value="bento">
+              <svg class="bento" aria-hidden="true" viewBox="0 0 44 44">
+                <path d="M8 23v-1m4 4v-8m4 13V13m4 14V17m4 8v-6m4 11V14m4 12v-8m4 5v-1"/>
+              </svg>
+              <span>Bento<small>Masculina</small></span>
+            </label>
+          </fieldset>
+          <fieldset class="models" aria-describedby="voice-note">
+            <legend>Modelo</legend>
+            <div class="model-list">
+              <label><input type="radio" name="mode" value="sopro" checked>
+                <strong>Sopro</strong><small>Local<span> · </span>rápido</small>
+              </label>
+              <label><input type="radio" name="mode" value="expressivo" disabled aria-label="Sopro Expressivo">
+                <strong>Expressivo</strong><small>Qwen3<span> · </span>2,7 GB</small>
+              </label>
+              <label><input type="radio" name="mode" value="conversa" disabled aria-label="Sopro Conversa">
+                <strong>Conversa</strong><small>VoxCPM2<span> · </span>3,2 GB</small>
+              </label>
+            </div>
+            <p id="voice-note">Luma e Bento têm vozes diferentes em cada modelo.</p>
+            <details id="setup" hidden>
+              <summary>Como ativar Expressivo e Conversa</summary>
+              <p>Reinicie o estúdio pelo terminal com o comando abaixo e recarregue a página.</p>
+              <code>uv run --extra expressivo python -m sopro studio</code>
+            </details>
+          </fieldset>
+          <div class="speed">
+            <div class="row">
+              <label for="speed">Velocidade</label>
+              <output for="speed" id="rate">1,00×</output>
+            </div>
+            <input type="range" id="speed" min="0.8" max="1.2" step="0.05" value="1">
+            <div class="ticks" aria-hidden="true"><span>0,8×</span><span>1×</span><span>1,2×</span></div>
+          </div>
+          <button id="render" type="submit" aria-keyshortcuts="Meta+Enter Control+Enter">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 11v2m4-6v10m4-14v18m4-12v6m4-9v12m4-8v4"/></svg>
+            <span>Gerar voz</span>
+            <time id="elapsed" aria-hidden="true"></time>
+            <kbd aria-hidden="true">⌘ ↵</kbd>
+          </button>
+        </section>
+      </form>
+      <div class="transport" role="region" aria-label="Reprodutor">
+        <audio id="audio" preload="metadata"></audio>
+        <button id="play" type="button" disabled aria-label="Reproduzir">
+          <svg class="start" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 4 13 8-13 8z"/></svg>
+          <svg class="pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+        </button>
+        <div class="track">
+          <div class="row">
+            <span id="take">Prévia do áudio</span>
+            <span class="time"><span id="now">0:00</span> / <span id="length">0:00</span></span>
+          </div>
+          <div class="wave">
+            <canvas id="wave" aria-hidden="true"></canvas>
+            <input type="range" min="0" max="1" step="0.01" value="0" disabled aria-label="Posição do áudio" id="seek">
+          </div>
+        </div>
+        <button id="download" disabled type="button" aria-label="Baixar WAV">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>
+          <span>Baixar WAV</span>
+        </button>
+      </div>
+    </div>
+    <div id="status" role="status"></div>
+    <p id="error" role="alert"></p>
+  </main>
+  <footer>
+    <a href="/ouvir">Teste às cegas
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg>
+    </a>
+  </footer>
+</body>
+</html>

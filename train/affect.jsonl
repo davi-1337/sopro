@@ -1,0 +1,240 @@
+{"text":"Quem anima um mergulho lá do trampolim?","emotion":"empolgada","split":"train"}
+{"text":"Justo ele, que sempre dorme cedo, virou a noite.","emotion":"surpresa","split":"train"}
+{"text":"Hoje não tive ânimo nem pra sair da cama.","emotion":"triste","split":"train"}
+{"text":"Tô louca pra ver o foguete decolar.","emotion":"empolgada","split":"dev"}
+{"text":"Você também sente esse vazio quando chega em casa?","emotion":"triste","split":"train"}
+{"text":"Não esquenta com isso, tá resolvido!","emotion":"calma","split":"train"}
+{"text":"A casa ficou vazia depois que ela partiu.","emotion":"triste","split":"train"}
+{"text":"Nossa, nunca imaginei encontrar neve aqui!","emotion":"surpresa","split":"train"}
+{"text":"É agora que o jogo vai pegar fogo.","emotion":"empolgada","split":"train"}
+{"text":"Poxa, eu queria tanto ficar mais um dia!","emotion":"triste","split":"train"}
+{"text":"Não é uma graça esse sorriso banguela?","emotion":"alegre","split":"train"}
+{"text":"Até agora não entendi como você descobriu.","emotion":"surpresa","split":"train"}
+{"text":"Que pena que acabou tão cedo!","emotion":"triste","split":"dev"}
+{"text":"Quanta falta você faz aqui!","emotion":"triste","split":"train"}
+{"text":"Não dá uma alegria ver a horta florindo?","emotion":"alegre","split":"dev"}
+{"text":"Leva o carregador preto, que é o seu!","emotion":"natural","split":"train"}
+{"text":"Eita, olha quem virou professor!","emotion":"surpresa","split":"train"}
+{"text":"Vocês estão prontos pra grande final?","emotion":"empolgada","split":"train"}
+{"text":"A despedida deixou um silêncio pesado no quarto.","emotion":"triste","split":"dev"}
+{"text":"Fica à vontade, a casa é sua!","emotion":"calma","split":"train"}
+{"text":"Você viu a minha cara de boba apaixonada?","emotion":"alegre","split":"train"}
+{"text":"Você tá me dizendo que ganhou duas vezes?","emotion":"surpresa","split":"train"}
+{"text":"O salão fica em frente à farmácia.","emotion":"natural","split":"train"}
+{"text":"Descansa um pouco, o resto espera até amanhã.","emotion":"calma","split":"dev"}
+{"text":"Quer um chá morno antes de dormir?","emotion":"calma","split":"train"}
+{"text":"Fala com a moça de crachá vermelho!","emotion":"natural","split":"dev"}
+{"text":"Como é que se acostuma com a solidão?","emotion":"triste","split":"train"}
+{"text":"Relaxa, meu amor, tá tudo sob controle!","emotion":"calma","split":"dev"}
+{"text":"Que saudade da voz da minha avó!","emotion":"triste","split":"train"}
+{"text":"Oba, sobrou brigadeiro pra mim!","emotion":"alegre","split":"train"}
+{"text":"Apoia os pés no chão e relaxa a testa.","emotion":"calma","split":"train"}
+{"text":"Que tal um instante de silêncio só pra gente?","emotion":"calma","split":"dev"}
+{"text":"Como assim, as duas são irmãs?","emotion":"surpresa","split":"train"}
+{"text":"A próxima reunião ficou pra sexta de manhã.","emotion":"natural","split":"train"}
+{"text":"Nunca pensei que o final fosse esse.","emotion":"surpresa","split":"dev"}
+{"text":"Foi um choque descobrir que o quadro era original.","emotion":"surpresa","split":"train"}
+{"text":"Guardei as roupinhas dele chorando baixinho.","emotion":"triste","split":"train"}
+{"text":"A torcida vibra antes do apito.","emotion":"empolgada","split":"dev"}
+{"text":"Eu precisei olhar de novo pra acreditar.","emotion":"surpresa","split":"train"}
+{"text":"O pedido da mesa seis tá pronto!","emotion":"natural","split":"dev"}
+{"text":"Será que um dia essa dor passa?","emotion":"triste","split":"train"}
+{"text":"Sem correria, eu espero você aqui!","emotion":"calma","split":"dev"}
+{"text":"Tentei disfarçar a tristeza, mas acabei chorando.","emotion":"triste","split":"train"}
+{"text":"Sério que já passou um ano?","emotion":"surpresa","split":"train"}
+{"text":"Viva a nossa amizade de tantos anos!","emotion":"alegre","split":"train"}
+{"text":"Ontem eu troquei o filtro da torneira.","emotion":"natural","split":"dev"}
+{"text":"Dá pra ver minha felicidade daqui?","emotion":"alegre","split":"train"}
+{"text":"Olha que fofura esse filhotinho dormindo!","emotion":"alegre","split":"train"}
+{"text":"Puxa, eu nem sabia que você cantava!","emotion":"surpresa","split":"train"}
+{"text":"Se quiser, conversamos quando você estiver pronto.","emotion":"calma","split":"train"}
+{"text":"A vontade de chorar veio bem no meio da festa.","emotion":"triste","split":"train"}
+{"text":"Que orgulho dessa menina tão querida!","emotion":"alegre","split":"train"}
+{"text":"Tô tão contente com a nossa casa nova.","emotion":"alegre","split":"train"}
+{"text":"Me deu uma vontade louca de sair correndo.","emotion":"empolgada","split":"train"}
+{"text":"A conta já veio com o desconto.","emotion":"natural","split":"train"}
+{"text":"Com paciência, a gente desembaraça esse fio.","emotion":"calma","split":"train"}
+{"text":"Topa estrear a pista comigo agora?","emotion":"empolgada","split":"train"}
+{"text":"Não vai me dizer que você conhece minha prima?","emotion":"surpresa","split":"train"}
+{"text":"Fiquei toda contente quando ouvi sua voz.","emotion":"alegre","split":"dev"}
+{"text":"Quem ficou com a pasta verde?","emotion":"natural","split":"train"}
+{"text":"Foi muito bom dividir essa conquista contigo.","emotion":"alegre","split":"train"}
+{"text":"Acordei feliz sem motivo nenhum hoje.","emotion":"alegre","split":"train"}
+{"text":"A notícia me deixou sem chão.","emotion":"triste","split":"train"}
+{"text":"Sábado eu pego as crianças na natação.","emotion":"natural","split":"dev"}
+{"text":"Fiquei magoado com o jeito que você falou.","emotion":"triste","split":"train"}
+{"text":"A gente costuma almoçar meio-dia e meia.","emotion":"natural","split":"train"}
+{"text":"Meu peito aperta quando toca aquela canção.","emotion":"triste","split":"train"}
+{"text":"Vamos sentar um pouquinho à sombra?","emotion":"calma","split":"train"}
+{"text":"Tem coisa mais gostosa que esse abraço?","emotion":"alegre","split":"train"}
+{"text":"O mercado fecha às sete nas quartas.","emotion":"natural","split":"train"}
+{"text":"Tô feliz da vida com meu cantinho.","emotion":"alegre","split":"train"}
+{"text":"Vamos agitar essa pista de dança?","emotion":"empolgada","split":"dev"}
+{"text":"Bora encarar essa trilha até o topo?","emotion":"empolgada","split":"train"}
+{"text":"Quem vem comigo na primeira fila da montanha-russa?","emotion":"empolgada","split":"train"}
+{"text":"Acelera que dá pra alcançar o primeiro lugar!","emotion":"empolgada","split":"dev"}
+{"text":"Deita a cabeça aqui no meu colo.","emotion":"calma","split":"train"}
+{"text":"Faltam duas páginas pra acabar o capítulo.","emotion":"natural","split":"train"}
+{"text":"Tô separando os livros por assunto.","emotion":"natural","split":"train"}
+{"text":"Passei a noite com um nó na garganta.","emotion":"triste","split":"train"}
+{"text":"Mas de onde saiu esse monte de gente?","emotion":"surpresa","split":"train"}
+{"text":"Só de falar na viagem já fico elétrico.","emotion":"empolgada","split":"dev"}
+{"text":"O ponto de encontro é na entrada principal!","emotion":"natural","split":"train"}
+{"text":"Tranquilo, pode terminar no seu tempo!","emotion":"calma","split":"train"}
+{"text":"Adorei o bilhetinho que você deixou na bolsa.","emotion":"alegre","split":"train"}
+{"text":"Caraca, o chão aqui é de vidro!","emotion":"surpresa","split":"dev"}
+{"text":"Seu carinho deixou minha semana mais bonita.","emotion":"alegre","split":"train"}
+{"text":"Ué, você não tava em Salvador?","emotion":"surpresa","split":"train"}
+{"text":"Mal posso esperar pra subir naquele palco.","emotion":"empolgada","split":"train"}
+{"text":"Como sigo em frente sem ele por perto?","emotion":"triste","split":"dev"}
+{"text":"A campainha tocou e eu dei um pulo.","emotion":"surpresa","split":"train"}
+{"text":"Vem rápido, o desfile vai começar!","emotion":"empolgada","split":"train"}
+{"text":"Hoje eu tô rindo à toa!","emotion":"alegre","split":"train"}
+{"text":"Parecia um galho até começar a andar.","emotion":"surpresa","split":"dev"}
+{"text":"Consegue sentir o corpo relaxando agora?","emotion":"calma","split":"train"}
+{"text":"Por essa eu realmente não esperava.","emotion":"surpresa","split":"train"}
+{"text":"Quero ver essa arquibancada inteira vibrando.","emotion":"empolgada","split":"train"}
+{"text":"A gente tem a tarde inteira pela frente.","emotion":"calma","split":"train"}
+{"text":"Que dia gostoso pra ficar juntinho!","emotion":"alegre","split":"dev"}
+{"text":"Se quiser, a gente conversa quando você estiver pronto.","emotion":"calma","split":"train"}
+{"text":"Fecha os olhos e imagina uma manhã fresquinha.","emotion":"calma","split":"train"}
+{"text":"Que sorte ter você por perto!","emotion":"alegre","split":"train"}
+{"text":"Ainda ponho dois pratos na mesa por costume.","emotion":"triste","split":"train"}
+{"text":"Senti sua falta no almoço de domingo.","emotion":"triste","split":"train"}
+{"text":"Felicidades, meus amigos, vocês merecem demais!","emotion":"alegre","split":"dev"}
+{"text":"Caramba, tinha uma piscina no terraço!","emotion":"surpresa","split":"train"}
+{"text":"Meu coração já tá acelerado só de pensar no show.","emotion":"empolgada","split":"train"}
+{"text":"Sabe o que mais me alegra nessa foto?","emotion":"alegre","split":"train"}
+{"text":"O pessoal da limpeza passa aqui depois do almoço.","emotion":"natural","split":"train"}
+{"text":"Deixa o pensamento ir embora sem fazer força.","emotion":"calma","split":"train"}
+{"text":"Posso ficar aqui em silêncio com você?","emotion":"calma","split":"train"}
+{"text":"Ué, desde quando você fala francês?","emotion":"surpresa","split":"dev"}
+{"text":"Ah, quem me dera voltar atrás!","emotion":"triste","split":"train"}
+{"text":"Não vejo a hora de conhecer o estúdio.","emotion":"empolgada","split":"train"}
+{"text":"Pode ficar tranquilo, eu cuido disso!","emotion":"calma","split":"train"}
+{"text":"Engoli o choro pra conseguir terminar a carta.","emotion":"triste","split":"dev"}
+{"text":"Já disse que amei o presente?","emotion":"alegre","split":"train"}
+{"text":"Gostei tanto do passeio que voltei cantando.","emotion":"alegre","split":"train"}
+{"text":"Essa tomada é pra geladeira.","emotion":"natural","split":"dev"}
+{"text":"Pode sossegar, eu já avisei em casa!","emotion":"calma","split":"train"}
+{"text":"Respira pelo nariz e solta o ar devagar.","emotion":"calma","split":"train"}
+{"text":"Não acredito que já amanheceu!","emotion":"surpresa","split":"dev"}
+{"text":"Solta o som que eu quero dançar!","emotion":"empolgada","split":"train"}
+{"text":"A energia desse lugar dá vontade de pular.","emotion":"empolgada","split":"train"}
+{"text":"Ah, como eu queria ter me despedido!","emotion":"triste","split":"train"}
+{"text":"Seu nome termina com esse ou com zê?","emotion":"natural","split":"train"}
+{"text":"Logo agora que as coisas estavam melhorando!","emotion":"triste","split":"train"}
+{"text":"A entrega inclui a montagem da estante?","emotion":"natural","split":"train"}
+{"text":"Vamos lá, falta só mais um ponto!","emotion":"empolgada","split":"train"}
+{"text":"Tô contando os segundos pra começar a corrida.","emotion":"empolgada","split":"train"}
+{"text":"O sofá vai na sala ou no escritório?","emotion":"natural","split":"train"}
+{"text":"Partiu praia assim que o sol nascer?","emotion":"empolgada","split":"train"}
+{"text":"Que tristeza ver nosso jardim tão abandonado!","emotion":"triste","split":"train"}
+{"text":"Posso te dar um abraço de parabéns?","emotion":"alegre","split":"train"}
+{"text":"Demorei um segundo pra reconhecer meu próprio rosto.","emotion":"surpresa","split":"dev"}
+{"text":"A surpresa foi tanta que derrubei o suco.","emotion":"surpresa","split":"dev"}
+{"text":"É uma delícia encontrar os amigos sem hora marcada.","emotion":"alegre","split":"train"}
+{"text":"Me explica como esse piano passou pela porta?","emotion":"surpresa","split":"dev"}
+{"text":"Avisa o motorista que é na esquina!","emotion":"natural","split":"train"}
+{"text":"A gente precisava mesmo acabar assim?","emotion":"triste","split":"train"}
+{"text":"A chave fica embaixo do vaso!","emotion":"natural","split":"train"}
+{"text":"Já tô imaginando a galera cantando o refrão.","emotion":"empolgada","split":"train"}
+{"text":"Trouxe as amostras de tecido que você pediu.","emotion":"natural","split":"train"}
+{"text":"A faixa da direita dá acesso ao estacionamento.","emotion":"natural","split":"train"}
+{"text":"É só passar o cartão aqui!","emotion":"natural","split":"train"}
+{"text":"Seu elogio fez meu dia ficar mais leve.","emotion":"alegre","split":"train"}
+{"text":"A animação é tanta que nem consigo dormir.","emotion":"empolgada","split":"train"}
+{"text":"É hoje que a gente quebra esse recorde!","emotion":"empolgada","split":"train"}
+{"text":"Levei um susto quando o espelho se mexeu.","emotion":"surpresa","split":"train"}
+{"text":"Acho que o cabo comprido serve.","emotion":"natural","split":"train"}
+{"text":"Pro pessoal do fundo, tem água ali!","emotion":"natural","split":"train"}
+{"text":"Meu turno começa depois do seu.","emotion":"natural","split":"train"}
+{"text":"Tô doida pra testar essa prancha nas ondas.","emotion":"empolgada","split":"train"}
+{"text":"O coração até aquece com tanto carinho.","emotion":"alegre","split":"dev"}
+{"text":"Nem em sonho eu esperava essa resposta.","emotion":"surpresa","split":"train"}
+{"text":"Não precisa resolver tudo numa noite só.","emotion":"calma","split":"train"}
+{"text":"Pode descansar, eu fico de olho nela.","emotion":"calma","split":"train"}
+{"text":"Que alegria te ver sorrindo de novo!","emotion":"alegre","split":"train"}
+{"text":"A notícia boa me deixou de orelha a orelha.","emotion":"alegre","split":"train"}
+{"text":"Pra cima deles, o título é nosso!","emotion":"empolgada","split":"train"}
+{"text":"Ai, como é bom estar em casa!","emotion":"alegre","split":"train"}
+{"text":"Fiquei de queixo caído com o preço do aluguel.","emotion":"surpresa","split":"train"}
+{"text":"Repara como a água desliza mansinha entre as pedras.","emotion":"calma","split":"train"}
+{"text":"Ô Paulo, a encomenda chegou!","emotion":"natural","split":"train"}
+{"text":"Você vai de carro ou de metrô?","emotion":"natural","split":"train"}
+{"text":"Toda vez que lembro da piada, dou risada.","emotion":"alegre","split":"train"}
+{"text":"Passei o jantar inteiro dando risada com meu irmão.","emotion":"alegre","split":"dev"}
+{"text":"Quem tá a fim de virar a noite cantando?","emotion":"empolgada","split":"train"}
+{"text":"Falta tão pouco pra gente estrear que eu mal durmo.","emotion":"empolgada","split":"dev"}
+{"text":"Ouve a chuva miudinha lá fora.","emotion":"calma","split":"train"}
+{"text":"Amei cada minuto do nosso piquenique.","emotion":"alegre","split":"train"}
+{"text":"Hoje bateu uma saudade difícil de explicar.","emotion":"triste","split":"dev"}
+{"text":"Quer que eu abaixe um pouco a luz?","emotion":"calma","split":"train"}
+{"text":"Inspira fundo e conta devagar até quatro.","emotion":"calma","split":"dev"}
+{"text":"Pera, foi ele mesmo que costurou isso?","emotion":"surpresa","split":"train"}
+{"text":"Essa linha para perto do hospital?","emotion":"natural","split":"train"}
+{"text":"Vai com tudo que a vitória tá perto!","emotion":"empolgada","split":"train"}
+{"text":"Minha nossa, tem uma coruja na sala!","emotion":"surpresa","split":"train"}
+{"text":"Foi triste desmontar o quarto das crianças.","emotion":"triste","split":"dev"}
+{"text":"Tem mais cadeira lá no depósito!","emotion":"natural","split":"train"}
+{"text":"Essa reviravolta me pegou completamente desprevenido.","emotion":"surpresa","split":"train"}
+{"text":"Tô com mil ideias pra nossa estreia.","emotion":"empolgada","split":"train"}
+{"text":"Gente, esse desenho é feito de areia!","emotion":"surpresa","split":"train"}
+{"text":"Por que a despedida ainda dói tanto?","emotion":"triste","split":"train"}
+{"text":"Tô pilhada pra mostrar a música nova.","emotion":"empolgada","split":"train"}
+{"text":"A luz baixinha ajuda a pegar no sono.","emotion":"calma","split":"train"}
+{"text":"Por que ninguém apareceu pra me ver?","emotion":"triste","split":"train"}
+{"text":"Tá tudo bem, ninguém aqui tá com pressa!","emotion":"calma","split":"train"}
+{"text":"Céus, a parede inteira gira!","emotion":"surpresa","split":"train"}
+{"text":"Espera aí, a festa era ontem?","emotion":"surpresa","split":"train"}
+{"text":"Hoje a gente vai arrasar na apresentação!","emotion":"empolgada","split":"train"}
+{"text":"Que pena perder a nossa última foto juntos!","emotion":"triste","split":"train"}
+{"text":"Vai deixando o peso do dia pra trás.","emotion":"calma","split":"dev"}
+{"text":"Eu imprimo o recibo e você confere os valores.","emotion":"natural","split":"train"}
+{"text":"A contagem regressiva pro festival já começou.","emotion":"empolgada","split":"train"}
+{"text":"Fico feliz de saber que você tá bem.","emotion":"alegre","split":"train"}
+{"text":"Pus suas cartas ao lado do telefone.","emotion":"natural","split":"train"}
+{"text":"Deixaram um recado pra você na recepção.","emotion":"natural","split":"train"}
+{"text":"Tô desanimada desde que fecharam a escola.","emotion":"triste","split":"train"}
+{"text":"Sua mensagem me arrancou um sorriso enorme.","emotion":"alegre","split":"train"}
+{"text":"Quem tá pronto pra aventura de amanhã?","emotion":"empolgada","split":"dev"}
+{"text":"Calma, meu bem, já passou!","emotion":"calma","split":"train"}
+{"text":"Quando vi o tamanho do peixe, perdi a fala.","emotion":"surpresa","split":"train"}
+{"text":"Que tal ouvir um pouco o barulho das ondas?","emotion":"calma","split":"train"}
+{"text":"Quer se acomodar melhor nessa almofada?","emotion":"calma","split":"dev"}
+{"text":"Eu jurava que essa porta dava na cozinha.","emotion":"surpresa","split":"train"}
+{"text":"Foi difícil voltar sozinho pelo mesmo caminho.","emotion":"triste","split":"train"}
+{"text":"A gente pode ir mais devagar?","emotion":"calma","split":"train"}
+{"text":"Vai no seu ritmo, sem se cobrar!","emotion":"calma","split":"train"}
+{"text":"Será que ele esqueceu do meu aniversário?","emotion":"triste","split":"train"}
+{"text":"Vai precisar de nota fiscal também?","emotion":"natural","split":"train"}
+{"text":"Eu tinha tanta esperança de que ele voltasse.","emotion":"triste","split":"train"}
+{"text":"A torcida tá pulando desde o aquecimento.","emotion":"empolgada","split":"train"}
+{"text":"Dói ver o balanço parado no quintal.","emotion":"triste","split":"train"}
+{"text":"Como não rir dessa sua imitação?","emotion":"alegre","split":"train"}
+{"text":"Recebi a notícia boa e abri um sorriso de orelha a orelha.","emotion":"alegre","split":"train"}
+{"text":"Do nada, apareceu um cavalo no campo de futebol.","emotion":"surpresa","split":"train"}
+{"text":"Põe meu nome na escala de amanhã?","emotion":"natural","split":"train"}
+{"text":"Eu me divirto demais com as suas histórias.","emotion":"alegre","split":"train"}
+{"text":"Tem uma tesoura nessa gaveta?","emotion":"natural","split":"dev"}
+{"text":"Você anotou o número do protocolo?","emotion":"natural","split":"dev"}
+{"text":"Vamos fazer uma pausa pra respirar?","emotion":"calma","split":"train"}
+{"text":"Recebi seu cartão e abri um sorrisão.","emotion":"alegre","split":"dev"}
+{"text":"Quem resiste a essa carinha tão linda?","emotion":"alegre","split":"dev"}
+{"text":"A brisa bate de leve na rede da varanda.","emotion":"calma","split":"dev"}
+{"text":"A senha de acesso vem no e-mail.","emotion":"natural","split":"dev"}
+{"text":"Aos poucos, vai soltando os ombros.","emotion":"calma","split":"train"}
+{"text":"De repente, o apresentador falou meu nome inteiro.","emotion":"surpresa","split":"train"}
+{"text":"Uau, coube tudo numa mochila só!","emotion":"surpresa","split":"train"}
+{"text":"Bora fazer história nesse campeonato!","emotion":"empolgada","split":"train"}
+{"text":"Fala baixinho que o bebê pegou no sono.","emotion":"calma","split":"train"}
+{"text":"Ai, que aperto no coração ver você partir!","emotion":"triste","split":"dev"}
+{"text":"E aí, preparados pra tirar o projeto do papel?","emotion":"empolgada","split":"train"}
+{"text":"Já tô de mochila pronta pra nossa aventura.","emotion":"empolgada","split":"train"}
+{"text":"Força, turma, a chegada é logo ali!","emotion":"empolgada","split":"dev"}
+{"text":"Você também chorou depois do abraço?","emotion":"triste","split":"dev"}
+{"text":"É duro aceitar que o sonho acabou.","emotion":"triste","split":"train"}
+{"text":"Já preenchi as duas vias do formulário.","emotion":"natural","split":"train"}
+{"text":"Achei que fosse brinquedo até ouvir o motor.","emotion":"surpresa","split":"train"}
+{"text":"Minha cara deve ter denunciado o espanto.","emotion":"surpresa","split":"train"}
+{"text":"Pra quem eu vou contar minhas histórias agora?","emotion":"triste","split":"train"}

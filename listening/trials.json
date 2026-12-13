@@ -1,0 +1,98 @@
+[
+  {
+    "id": "880924bf4c0c",
+    "voice": "Luma",
+    "emotion": "natural",
+    "text": "Ah, eu ia te ligar agora. Você já tá saindo?",
+    "a": "/listening/audio/880924bf4c0c-a.wav",
+    "b": "/listening/audio/880924bf4c0c-b.wav"
+  },
+  {
+    "id": "bfcb3ccaae76",
+    "voice": "Luma",
+    "emotion": "alegre",
+    "text": "Olha só quem apareceu! Vem cá, me dá um abraço.",
+    "a": "/listening/audio/bfcb3ccaae76-a.wav",
+    "b": "/listening/audio/bfcb3ccaae76-b.wav"
+  },
+  {
+    "id": "775d6e836a2b",
+    "voice": "Luma",
+    "emotion": "calma",
+    "text": "Ei, tá tudo bem. Pode falar, eu tô aqui.",
+    "a": "/listening/audio/775d6e836a2b-a.wav",
+    "b": "/listening/audio/775d6e836a2b-b.wav"
+  },
+  {
+    "id": "f3b6b99294ea",
+    "voice": "Luma",
+    "emotion": "surpresa",
+    "text": "Pera aí. Você fez isso tudo hoje de manhã?",
+    "a": "/listening/audio/f3b6b99294ea-a.wav",
+    "b": "/listening/audio/f3b6b99294ea-b.wav"
+  },
+  {
+    "id": "7af2facd957d",
+    "voice": "Luma",
+    "emotion": "triste",
+    "text": "Eu ia guardar um pedaço pra ela. Esqueci que ela não vem mais.",
+    "a": "/listening/audio/7af2facd957d-a.wav",
+    "b": "/listening/audio/7af2facd957d-b.wav"
+  },
+  {
+    "id": "ba6e0a8ad36a",
+    "voice": "Luma",
+    "emotion": "empolgada",
+    "text": "Passou! Caramba, a gente passou na primeira tentativa!",
+    "a": "/listening/audio/ba6e0a8ad36a-a.wav",
+    "b": "/listening/audio/ba6e0a8ad36a-b.wav"
+  },
+  {
+    "id": "4ad8a3287b14",
+    "voice": "Bento",
+    "emotion": "natural",
+    "text": "Ah, eu ia te ligar agora. Você já tá saindo?",
+    "a": "/listening/audio/4ad8a3287b14-a.wav",
+    "b": "/listening/audio/4ad8a3287b14-b.wav"
+  },
+  {
+    "id": "b21c482d7e26",
+    "voice": "Bento",
+    "emotion": "alegre",
+    "text": "Olha só quem apareceu! Vem cá, me dá um abraço.",
+    "a": "/listening/audio/b21c482d7e26-a.wav",
+    "b": "/listening/audio/b21c482d7e26-b.wav"
+  },
+  {
+    "id": "024ea8f018ff",
+    "voice": "Bento",
+    "emotion": "calma",
+    "text": "Ei, tá tudo bem. Pode falar, eu tô aqui.",
+    "a": "/listening/audio/024ea8f018ff-a.wav",
+    "b": "/listening/audio/024ea8f018ff-b.wav"
+  },
+  {
+    "id": "418cac231814",
+    "voice": "Bento",
+    "emotion": "surpresa",
+    "text": "Pera aí. Você fez isso tudo hoje de manhã?",
+    "a": "/listening/audio/418cac231814-a.wav",
+    "b": "/listening/audio/418cac231814-b.wav"
+  },
+  {
+    "id": "c046f2a2acad",
+    "voice": "Bento",
+    "emotion": "triste",
+    "text": "Eu ia guardar um pedaço pra ela. Esqueci que ela não vem mais.",
+    "a": "/listening/audio/c046f2a2acad-a.wav",
+    "b": "/listening/audio/c046f2a2acad-b.wav"
+  },
+  {
+    "id": "ac2576aa8145",
+    "voice": "Bento",
+    "emotion": "empolgada",
+    "text": "Passou! Caramba, a gente passou na primeira tentativa!",
+    "a": "/listening/audio/ac2576aa8145-a.wav",
+    "b": "/listening/audio/ac2576aa8145-b.wav"
+  }
+]

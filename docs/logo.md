@@ -1,0 +1,3 @@
+Vogal Lab • generated with the built-in image generation tool
+
+Square avatar mark for Vogal Lab, a Brazilian voice synthesis lab. One confident minimal symbol centered on a flat warm ivory background. Form a compact geometric V out of two chunky, tapered, smoothly curving indigo sound waves, with a small brilliant orange-red circle held in the negative space between the tips. Memorable Brazilian modernist graphic design, playful asymmetric counterform, extremely crisp flat vector-like silhouettes, no gradients, no shadows, no texture, no text, no other letters, no mockup, no border, generous safe margins for circular avatar cropping. One single mark only.

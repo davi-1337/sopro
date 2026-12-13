@@ -1,0 +1,39 @@
+Sopro PT-BR
+Vogal Lab • Davi Antonio de Oliveira, 2026
+
+The ONNX graph is a modification of hexgrad/Kokoro-82M (Apache-2.0)
+https://huggingface.co/hexgrad/Kokoro-82M
+Kokoro v1.0 ONNX conversion and style vectors distributed by thewh1teagle/kokoro-onnx
+https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
+Source asset digests are in train/assets.py. Modifications add a residual
+prosody controller, an F0 adjustment before the decoder, a duration
+adjustment and two fused speaker banks. Base acoustic weights are frozen.
+The source styles for Luma are pf_dora, af_heart, af_bella and ff_siwis.
+The source styles for Bento are pm_alex, pm_santa, am_michael and am_fenrir.
+
+Training uses the PT-BR train split of Google FLEURS, Alexis Conneau et al.,
+derived from FLoRes-101, licensed CC BY 4.0. Speech was filtered and
+transformed into aggregate pitch and duration targets. No raw FLEURS
+recordings are redistributed.
+https://huggingface.co/datasets/google/fleurs/tree/70bb2e84b976b7e960aa89f1c648e09c59f894dd
+https://creativecommons.org/licenses/by/4.0/
+
+External runtimes, phonemizers, ASR models and their data retain their
+respective licenses. No third-party runtime binaries are included.
+
+Performance profile sources
+Qwen3-TTS-12Hz-1.7B-CustomVoice (Apache-2.0), via MLX Community.
+https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice
+VoxCPM2 (Apache-2.0), OpenBMB, via MLX Community.
+https://huggingface.co/openbmb/VoxCPM2
+The two WAVs in sopro/anchors are synthetic designs, generated from
+descriptions by VoxCPM2. No human sample was supplied for either.
+The optional sentence encoder is paraphrase-multilingual-MiniLM-L12-v2
+from sentence-transformers. All three model downloads are separate.
+
+emoUERJ, Universidade do Estado do Rio de Janeiro, CC BY 4.0.
+https://doi.org/10.5281/zenodo.5427549
+Six calibration actors supplied aggregate acoustic statistics, including
+speaker-relative F0 differences across emotions. The source audio is
+not redistributed or used as a voice prompt. See human/README.md for the
+local transformation and licensing details.

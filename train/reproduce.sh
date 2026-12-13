@@ -8,5 +8,12 @@ python -m train.style
 python -m train.pairs
 python -m train.contour
 python -m train.select
+mkdir -p results
+for report in prosody selected calibration ranking; do
+    cp "runs/$report.json" results/
+done
 python -m pytest -q
 sh bench/evaluate.sh
+for mode in base final; do
+    python -m quality "runs/$mode" --out "results/$mode-quality.json"
+done

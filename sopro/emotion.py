@@ -108,12 +108,24 @@ def pause(text, emotion):
     return seconds
 
 
-def classify(text):
+def interpretations(parts, emotion):
+    """Resolve each segment once. Reuse the offline fallback for this request."""
     from huggingface_hub.errors import LocalEntryNotFoundError
 
     from .semantic import route
 
-    try:
-        return route(text)
-    except LocalEntryNotFoundError:
-        return lexical(text)
+    predict = route
+    for text in parts:
+        if emotion != "auto":
+            yield text, emotion
+            continue
+        try:
+            mood = predict(text)
+        except LocalEntryNotFoundError:
+            predict = lexical
+            mood = predict(text)
+        yield text, mood
+
+
+def classify(text):
+    return next(interpretations([text], "auto"))[1]

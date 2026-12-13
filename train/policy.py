@@ -46,8 +46,25 @@ def cost(r, ref):
     )
 
 
+def export_reference(ref):
+    Path("sopro/ranges.json").write_text(
+        json.dumps(
+            {
+                voice: {
+                    mood: ref[voice, mood].tolist()
+                    for mood in ("natural", "alegre", "triste")
+                }
+                for voice in SPEAKERS
+            },
+            indent=2,
+        )
+        + "\n"
+    )
+
+
 def main():
     ref = reference()
+    export_reference(ref)
     out = {}
     report = {}
     for v in SPEAKERS:

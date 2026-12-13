@@ -1,0 +1,29 @@
+{
+  "paired": 2672,
+  "extracted": 2672,
+  "base_mae_duration": 0.2591093182563782,
+  "corrected_mae_duration": 0.20699268252241845,
+  "base_mae_pitch": 1.850558876991272,
+  "corrected_mae_pitch": 1.6507699489593506,
+  "samples": [
+    2155,
+    262,
+    255
+  ],
+  "hours": [
+    7.685133333333333,
+    0.9188333333333333,
+    0.90135
+  ],
+  "unique_texts": [
+    1136,
+    138,
+    135
+  ],
+  "weights": 3682,
+  "epoch": 5,
+  "epochs_run": 17,
+  "mae_log_duration": 0.16026165684064228,
+  "mae_pitch": 1.6316672563552856,
+  "mae_pitch_mean": 1.6658873558044434
+}

@@ -6,7 +6,7 @@ from pathlib import Path
 import numpy as np
 
 from .acoustic import RATE, trim
-from .emotion import classify
+from .emotion import interpretations
 
 REPO = "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-6bit"
 REV = "1c6c0ff58c43afa8df571facde2efa077efd85e2"
@@ -45,7 +45,7 @@ def groups(text, limit=205):
                 yield current
             current = ""
             yield from chunks(s, limit)
-        elif len(current) + len(s) + 1 > limit:
+        elif current and len(current) + len(s) + 1 > limit:
             yield current
             current = s
         else:
@@ -129,14 +129,8 @@ def render(text, voice, speed, emotion):
 
     return join(
         (
-            (
-                s,
-                directed(
-                    s, voice, classify(s) if emotion == "auto" else emotion, speed
-                ),
-            )
-            for s in groups(text)
+            (s, directed(s, voice, mood, speed), mood)
+            for s, mood in interpretations(groups(text), emotion)
         ),
-        emotion,
-        speed,
+        speed=speed,
     )

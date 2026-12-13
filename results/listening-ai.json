@@ -1,0 +1,26 @@
+{
+  "evaluator": "AI agents with the same underlying assistant, one separate context per task. No human listeners. Exploratory only.",
+  "identification": {
+    "conversa": {
+      "trials": 12,
+      "correct": 12,
+      "picked_a": 5
+    },
+    "sopro": {
+      "trials": 12,
+      "correct": 12,
+      "picked_a": 3
+    },
+    "expressivo": {
+      "trials": 12,
+      "correct": 12,
+      "picked_a": 5
+    }
+  },
+  "preference": {
+    "expressivo": 6,
+    "conversa": 6,
+    "picked_a": 9,
+    "trials": 12
+  }
+}

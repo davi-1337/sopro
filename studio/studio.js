@@ -122,7 +122,7 @@ async function loadModels() {
   for (const radio of form.elements.mode) {
     if (radio.value !== "sopro") radio.disabled = !available;
   }
-  if (!available) form.elements.mode.value = "sopro";
+  form.elements.mode.value = available ? "expressivo" : "sopro";
   el("setup").hidden = available;
   refresh();
 }

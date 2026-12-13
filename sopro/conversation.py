@@ -3,7 +3,7 @@
 import hashlib
 from pathlib import Path
 
-from .emotion import classify
+from .emotion import interpretations
 from .expressive import DIRECTIONS, groups
 
 
@@ -21,8 +21,7 @@ def render(text, voice, speed, emotion):
         else ""
     )
 
-    def generate_group(part):
-        mood = classify(part) if emotion == "auto" else emotion
+    def generate_group(part, mood):
         direction = "Brazilian Portuguese. " + DIRECTIONS[mood] + pace
         return generate(
             part,
@@ -34,4 +33,10 @@ def render(text, voice, speed, emotion):
             steps=10,
         )
 
-    return join(((s, generate_group(s)) for s in groups(text, 165)), emotion, speed)
+    return join(
+        (
+            (s, generate_group(s, mood), mood)
+            for s, mood in interpretations(groups(text, 165), emotion)
+        ),
+        speed=speed,
+    )

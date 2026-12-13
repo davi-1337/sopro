@@ -5,7 +5,10 @@ The ONNX graph is a modification of hexgrad/Kokoro-82M (Apache-2.0)
 https://huggingface.co/hexgrad/Kokoro-82M
 Kokoro v1.0 ONNX conversion and style vectors distributed by thewh1teagle/kokoro-onnx
 https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
-Source asset digests are in train/assets.py. Modifications add a residual
+ONNX optimization by taylorchu/kokoro-onnx.
+https://github.com/taylorchu/kokoro-onnx
+Source asset digests are in https://github.com/davi-1337/sopro/blob/main/train/assets.py.
+Modifications add a residual
 prosody controller, an F0 adjustment before the decoder, a duration
 adjustment and two fused speaker banks. Base acoustic weights are frozen.
 The source styles for Luma are pf_dora, af_heart, af_bella and ff_siwis.
@@ -31,9 +34,11 @@ descriptions by VoxCPM2. No human sample was supplied for either.
 The optional sentence encoder is paraphrase-multilingual-MiniLM-L12-v2
 from sentence-transformers. All three model downloads are separate.
 
-emoUERJ, Universidade do Estado do Rio de Janeiro, CC BY 4.0.
+Rodrigo Gregory Bastos Germano, Michel Pompeu Tcheou,
+Felipe da Rocha Henriques and Sergio Pinto Gomes Junior (2021).
+emoUERJ, an emotional speech database in Portuguese. CC BY 4.0.
 https://doi.org/10.5281/zenodo.5427549
 Six calibration actors supplied aggregate acoustic statistics, including
 speaker-relative F0 differences across emotions. The source audio is
-not redistributed or used as a voice prompt. See human/README.md for the
-local transformation and licensing details.
+not redistributed or used as a voice prompt. See the transformation and license notes at
+https://github.com/davi-1337/sopro/blob/main/human/README.md

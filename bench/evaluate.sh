@@ -10,6 +10,7 @@ for variant in base final; do
 done
 python -m bench.compare results/base.json results/final.json --out results/changes.json
 python -m bench.paired
+python -m bench.acoustic_interval
 for variant in base final; do
     python -m bench.second "runs/$variant" --out "results/$variant-turbo.json"
 done

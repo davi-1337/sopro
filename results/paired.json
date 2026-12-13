@@ -1,0 +1,2104 @@
+{
+  "summary": {
+    "samples": 174,
+    "valid": 174,
+    "base": {
+      "pitch": 1.7950116185331966,
+      "log_duration": 0.2594096064933631
+    },
+    "final": {
+      "pitch": 1.674164924689261,
+      "log_duration": 0.1731700945429094
+    }
+  },
+  "results": [
+    {
+      "key": "310-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.2901322918208993,
+        "log_duration": 0.18021268288878112
+      },
+      "final": {
+        "pitch": 0.9694729404507803,
+        "log_duration": 0.033871387332105485
+      }
+    },
+    {
+      "key": "450-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.685356007416088,
+        "log_duration": 0.3123894683016877
+      },
+      "final": {
+        "pitch": 2.0390183034682687,
+        "log_duration": 0.12339919931269483
+      }
+    },
+    {
+      "key": "710-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.9946060780453112,
+        "log_duration": 0.1871590258913991
+      },
+      "final": {
+        "pitch": 1.6576672768995089,
+        "log_duration": 0.05416657157148652
+      }
+    },
+    {
+      "key": "330-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.4040495328285816,
+        "log_duration": 0.30845571101809144
+      },
+      "final": {
+        "pitch": 1.6224216908401257,
+        "log_duration": 0.15664969815008734
+      }
+    },
+    {
+      "key": "500-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 2.054450680238582,
+        "log_duration": 0.10653428678633992
+      },
+      "final": {
+        "pitch": 1.8458662220494708,
+        "log_duration": 0.057424582751591124
+      }
+    },
+    {
+      "key": "700-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.424727293985254,
+        "log_duration": 0.2183597723807531
+      },
+      "final": {
+        "pitch": 1.8602834804930923,
+        "log_duration": 0.07859783000559428
+      }
+    },
+    {
+      "key": "1240-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.6709221203875466,
+        "log_duration": 0.382052304691078
+      },
+      "final": {
+        "pitch": 1.489064595529458,
+        "log_duration": 0.26345619475622417
+      }
+    },
+    {
+      "key": "20-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.4836088414611692,
+        "log_duration": 0.37322674918041
+      },
+      "final": {
+        "pitch": 1.125287629159414,
+        "log_duration": 0.1884926459810714
+      }
+    },
+    {
+      "key": "730-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.117805969379587,
+        "log_duration": 0.28148711095752477
+      },
+      "final": {
+        "pitch": 1.8720605476428487,
+        "log_duration": 0.12425792690317872
+      }
+    },
+    {
+      "key": "1430-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.1760794536108055,
+        "log_duration": 0.5347963976319501
+      },
+      "final": {
+        "pitch": 1.6942835276419705,
+        "log_duration": 0.3429053898218446
+      }
+    },
+    {
+      "key": "580-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 2.0050346743234386,
+        "log_duration": 0.27416828264378346
+      },
+      "final": {
+        "pitch": 2.0456262683137,
+        "log_duration": 0.21805441116546387
+      }
+    },
+    {
+      "key": "1090-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.8584773762286189,
+        "log_duration": 0.015559764148461053
+      },
+      "final": {
+        "pitch": 1.9681655196189995,
+        "log_duration": 0.0810627843777545
+      }
+    },
+    {
+      "key": "270-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.779958538179244,
+        "log_duration": 0.4811966543709101
+      },
+      "final": {
+        "pitch": 1.8375435108882663,
+        "log_duration": 0.3068053532529329
+      }
+    },
+    {
+      "key": "570-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.223068402131373,
+        "log_duration": 0.25119016186933374
+      },
+      "final": {
+        "pitch": 1.9554766085467756,
+        "log_duration": 0.09476001900812081
+      }
+    },
+    {
+      "key": "580-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.4634545040750828,
+        "log_duration": 0.17271266279750463
+      },
+      "final": {
+        "pitch": 1.5249089943671317,
+        "log_duration": 0.004587198896718991
+      }
+    },
+    {
+      "key": "110-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.7156385297319143,
+        "log_duration": 0.315936056553316
+      },
+      "final": {
+        "pitch": 1.337225008370412,
+        "log_duration": 0.1550056897406793
+      }
+    },
+    {
+      "key": "90-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.2536194486616183,
+        "log_duration": 0.4030672498676342
+      },
+      "final": {
+        "pitch": 1.2962227479676867,
+        "log_duration": 0.21626060706632355
+      }
+    },
+    {
+      "key": "220-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 2.265756030974346,
+        "log_duration": 0.0735703006548225
+      },
+      "final": {
+        "pitch": 1.6470271654716604,
+        "log_duration": 0.0020001081535707677
+      }
+    },
+    {
+      "key": "400-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.1391112144379556,
+        "log_duration": 0.15916487162273807
+      },
+      "final": {
+        "pitch": 0.764322337779986,
+        "log_duration": 0.005791493540310277
+      }
+    },
+    {
+      "key": "1110-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.17545839125056,
+        "log_duration": 0.4730306584738728
+      },
+      "final": {
+        "pitch": 2.2474314472463908,
+        "log_duration": 0.2365436919859789
+      }
+    },
+    {
+      "key": "1500-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.264574151842373,
+        "log_duration": 0.07987213201593857
+      },
+      "final": {
+        "pitch": 1.315489830741363,
+        "log_duration": 0.08436372626338606
+      }
+    },
+    {
+      "key": "810-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.738591156974739,
+        "log_duration": 0.28982229654587677
+      },
+      "final": {
+        "pitch": 1.7523135149236968,
+        "log_duration": 0.2239005757410526
+      }
+    },
+    {
+      "key": "340-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.071019258896578,
+        "log_duration": 0.22073096422570648
+      },
+      "final": {
+        "pitch": 1.3103397134049803,
+        "log_duration": 0.09573100665065226
+      }
+    },
+    {
+      "key": "270-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.286663875114987,
+        "log_duration": 0.13058407122236249
+      },
+      "final": {
+        "pitch": 0.9314815427688079,
+        "log_duration": 0.04712677924384456
+      }
+    },
+    {
+      "key": "410-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.0434811627096106,
+        "log_duration": 0.33963083783183645
+      },
+      "final": {
+        "pitch": 1.4961235637325982,
+        "log_duration": 0.24305000982605574
+      }
+    },
+    {
+      "key": "1080-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.9259720930328452,
+        "log_duration": 0.12635828932120363
+      },
+      "final": {
+        "pitch": 1.331333891526314,
+        "log_duration": 0.03600621198880605
+      }
+    },
+    {
+      "key": "210-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.5738836781861993,
+        "log_duration": 0.051514212306900564
+      },
+      "final": {
+        "pitch": 1.7283432348820296,
+        "log_duration": 0.10308279647219898
+      }
+    },
+    {
+      "key": "510-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 0.9204890178585698,
+        "log_duration": 0.07330945873797257
+      },
+      "final": {
+        "pitch": 0.7051137129339338,
+        "log_duration": 0.07957619878269906
+      }
+    },
+    {
+      "key": "680-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.04809015727601,
+        "log_duration": 0.7149319409844144
+      },
+      "final": {
+        "pitch": 1.1780560904762472,
+        "log_duration": 0.5556921916496851
+      }
+    },
+    {
+      "key": "1310-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.9663174076854824,
+        "log_duration": 0.18209886300625788
+      },
+      "final": {
+        "pitch": 0.8095490207509024,
+        "log_duration": 0.05940689099679197
+      }
+    },
+    {
+      "key": "690-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 6.762932075870248,
+        "log_duration": 0.3936125124677994
+      },
+      "final": {
+        "pitch": 6.8078354561565035,
+        "log_duration": 0.21548063995899502
+      }
+    },
+    {
+      "key": "760-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.1598613949663363,
+        "log_duration": 0.5603674242259702
+      },
+      "final": {
+        "pitch": 2.2683520386143625,
+        "log_duration": 0.390180599898009
+      }
+    },
+    {
+      "key": "920-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.9648072637628535,
+        "log_duration": 0.3254886792292835
+      },
+      "final": {
+        "pitch": 1.5882081183939891,
+        "log_duration": 0.2708556870811152
+      }
+    },
+    {
+      "key": "350-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.022818292741242,
+        "log_duration": 0.05939975416443888
+      },
+      "final": {
+        "pitch": 1.975787284522319,
+        "log_duration": 0.10718422158150576
+      }
+    },
+    {
+      "key": "330-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 4.849334724541274,
+        "log_duration": 0.02204823496130004
+      },
+      "final": {
+        "pitch": 5.0931649535813435,
+        "log_duration": 0.06324399139956727
+      }
+    },
+    {
+      "key": "1180-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.2610095544035236,
+        "log_duration": 0.2386813298955417
+      },
+      "final": {
+        "pitch": 1.2187690091566852,
+        "log_duration": 0.17718260761845217
+      }
+    },
+    {
+      "key": "460-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 2.1155276322641954,
+        "log_duration": 0.1565208054516618
+      },
+      "final": {
+        "pitch": 1.852676288188567,
+        "log_duration": 0.0953100744067652
+      }
+    },
+    {
+      "key": "1160-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 3.720854172814056,
+        "log_duration": 0.37689176672784486
+      },
+      "final": {
+        "pitch": 3.490323920185402,
+        "log_duration": 0.27647301898079757
+      }
+    },
+    {
+      "key": "180-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.7143669537556105,
+        "log_duration": 0.444600460783096
+      },
+      "final": {
+        "pitch": 1.4328203885447297,
+        "log_duration": 0.2907665875480645
+      }
+    },
+    {
+      "key": "1010-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.7195142378189057,
+        "log_duration": 0.7995870848230568
+      },
+      "final": {
+        "pitch": 1.3040722630939723,
+        "log_duration": 0.6663257070509916
+      }
+    },
+    {
+      "key": "220-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.010191463972699,
+        "log_duration": 0.3068859530908461
+      },
+      "final": {
+        "pitch": 2.0983961671126377,
+        "log_duration": 0.1473093239775909
+      }
+    },
+    {
+      "key": "140-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 0.8251504554751198,
+        "log_duration": 0.16890094671969003
+      },
+      "final": {
+        "pitch": 0.9943625971811362,
+        "log_duration": 0.03679101844254484
+      }
+    },
+    {
+      "key": "1170-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.5063426727591323,
+        "log_duration": 0.22757897713432396
+      },
+      "final": {
+        "pitch": 1.4597652756375652,
+        "log_duration": 0.08167236708214798
+      }
+    },
+    {
+      "key": "1100-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.341074958600166,
+        "log_duration": 0.5210235623893404
+      },
+      "final": {
+        "pitch": 1.279618601112453,
+        "log_duration": 0.4417503814948325
+      }
+    },
+    {
+      "key": "840-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.8092574647311042,
+        "log_duration": 0.017409518275547153
+      },
+      "final": {
+        "pitch": 1.3563898731939061,
+        "log_duration": 0.11133253117055597
+      }
+    },
+    {
+      "key": "230-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.51447148245394,
+        "log_duration": 0.1108466298720936
+      },
+      "final": {
+        "pitch": 1.3752018020145305,
+        "log_duration": 0.06784515887128206
+      }
+    },
+    {
+      "key": "960-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.4612040100104622,
+        "log_duration": 0.2993532383470199
+      },
+      "final": {
+        "pitch": 1.4197436270017303,
+        "log_duration": 0.1435268783348409
+      }
+    },
+    {
+      "key": "1040-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.7783511729397392,
+        "log_duration": 0.23826501079599183
+      },
+      "final": {
+        "pitch": 1.673842854593992,
+        "log_duration": 0.1666397985382897
+      }
+    },
+    {
+      "key": "370-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 2.120055697779179,
+        "log_duration": 0.3316349347780312
+      },
+      "final": {
+        "pitch": 2.0758039549433134,
+        "log_duration": 0.24894321893291815
+      }
+    },
+    {
+      "key": "1350-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.403582060694001,
+        "log_duration": 0.20849513303652722
+      },
+      "final": {
+        "pitch": 1.2055206486695855,
+        "log_duration": 0.05355331392749818
+      }
+    },
+    {
+      "key": "10-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.0213381961372368,
+        "log_duration": 0.30732761755240956
+      },
+      "final": {
+        "pitch": 1.2601035212491163,
+        "log_duration": 0.1899154330035584
+      }
+    },
+    {
+      "key": "200-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.2673683799391733,
+        "log_duration": 0.5122572390696605
+      },
+      "final": {
+        "pitch": 1.453594170503579,
+        "log_duration": 0.3219035105784416
+      }
+    },
+    {
+      "key": "80-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.8761468360095708,
+        "log_duration": 0.27605398391248936
+      },
+      "final": {
+        "pitch": 1.637494974150982,
+        "log_duration": 0.23084854714444303
+      }
+    },
+    {
+      "key": "830-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.7457939984403612,
+        "log_duration": 0.3704098975446368
+      },
+      "final": {
+        "pitch": 2.0707293755681175,
+        "log_duration": 0.24221185089547648
+      }
+    },
+    {
+      "key": "1090-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.7168632149682441,
+        "log_duration": 0.06948057276891673
+      },
+      "final": {
+        "pitch": 1.6076710384659325,
+        "log_duration": 0.11080639532725067
+      }
+    },
+    {
+      "key": "820-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.2585637576157511,
+        "log_duration": 0.19937485018998258
+      },
+      "final": {
+        "pitch": 1.1453270569157725,
+        "log_duration": 0.1080598814529461
+      }
+    },
+    {
+      "key": "170-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.1673080576472539,
+        "log_duration": 0.02352664130270199
+      },
+      "final": {
+        "pitch": 1.0944538191513709,
+        "log_duration": 0.052926914412740445
+      }
+    },
+    {
+      "key": "470-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.0687467034365081,
+        "log_duration": 0.045088481010889137
+      },
+      "final": {
+        "pitch": 0.7677031005041866,
+        "log_duration": 0.01428592185441202
+      }
+    },
+    {
+      "key": "1490-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 2.015861482166703,
+        "log_duration": 0.002038647638344493
+      },
+      "final": {
+        "pitch": 1.9707482817933522,
+        "log_duration": 0.03403740883546513
+      }
+    },
+    {
+      "key": "530-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.056939479161035,
+        "log_duration": 0.4856485447281518
+      },
+      "final": {
+        "pitch": 1.6294645527935645,
+        "log_duration": 0.2753846562776032
+      }
+    },
+    {
+      "key": "1490-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.979865366257089,
+        "log_duration": 0.03522864843666351
+      },
+      "final": {
+        "pitch": 2.020973275510098,
+        "log_duration": 0.0633359186188911
+      }
+    },
+    {
+      "key": "950-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 0.971470861585485,
+        "log_duration": 0.05110258095675313
+      },
+      "final": {
+        "pitch": 1.1702505356493784,
+        "log_duration": 0.01884312528546994
+      }
+    },
+    {
+      "key": "940-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.7922491870871469,
+        "log_duration": 0.3752660967017345
+      },
+      "final": {
+        "pitch": 1.4262354220829407,
+        "log_duration": 0.1926542220076426
+      }
+    },
+    {
+      "key": "380-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.8818981119375175,
+        "log_duration": 0.3873587083046459
+      },
+      "final": {
+        "pitch": 1.5357506901991402,
+        "log_duration": 0.21193207179470752
+      }
+    },
+    {
+      "key": "1140-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.6559866089341566,
+        "log_duration": 0.5196030011190267
+      },
+      "final": {
+        "pitch": 1.9710930141204468,
+        "log_duration": 0.3799505817711939
+      }
+    },
+    {
+      "key": "1210-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.7259191177848805,
+        "log_duration": 0.39876392412769857
+      },
+      "final": {
+        "pitch": 1.7199326642290687,
+        "log_duration": 0.3421116087853182
+      }
+    },
+    {
+      "key": "480-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.3848835237250419,
+        "log_duration": 0.18588483647333476
+      },
+      "final": {
+        "pitch": 0.9713455227931318,
+        "log_duration": 0.021477656478887663
+      }
+    },
+    {
+      "key": "210-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 2.195237431646958,
+        "log_duration": 0.02048926796708317
+      },
+      "final": {
+        "pitch": 2.2097419722195966,
+        "log_duration": 0.051213650898099594
+      }
+    },
+    {
+      "key": "250-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.817059616435689,
+        "log_duration": 0.26589811161981913
+      },
+      "final": {
+        "pitch": 1.4686343578224093,
+        "log_duration": 0.07133789345468422
+      }
+    },
+    {
+      "key": "860-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.7882273715393016,
+        "log_duration": 0.5775706261468474
+      },
+      "final": {
+        "pitch": 2.812636806590552,
+        "log_duration": 0.4344697825061741
+      }
+    },
+    {
+      "key": "780-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.406743580787249,
+        "log_duration": 0.11792414615844793
+      },
+      "final": {
+        "pitch": 1.1981247463271416,
+        "log_duration": 0.03717216021681713
+      }
+    },
+    {
+      "key": "500-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.983576536807872,
+        "log_duration": 0.5106545750696938
+      },
+      "final": {
+        "pitch": 3.11964307662806,
+        "log_duration": 0.3622640680414211
+      }
+    },
+    {
+      "key": "670-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.5462737471179313,
+        "log_duration": 0.004147952182830483
+      },
+      "final": {
+        "pitch": 1.6349608761545205,
+        "log_duration": 0.16780735227793464
+      }
+    },
+    {
+      "key": "300-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.1782955933833597,
+        "log_duration": 0.1254826677393921
+      },
+      "final": {
+        "pitch": 1.3781583595650686,
+        "log_duration": 0.0004109354370127605
+      }
+    },
+    {
+      "key": "890-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.3300172115287594,
+        "log_duration": 0.43583407220766057
+      },
+      "final": {
+        "pitch": 1.2904929630514133,
+        "log_duration": 0.31576740916013923
+      }
+    },
+    {
+      "key": "1410-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.5468229870125436,
+        "log_duration": 0.24867478189754078
+      },
+      "final": {
+        "pitch": 1.380966534064042,
+        "log_duration": 0.16781116844524613
+      }
+    },
+    {
+      "key": "290-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.4789722673490926,
+        "log_duration": 0.14268475935354674
+      },
+      "final": {
+        "pitch": 1.3665799672738566,
+        "log_duration": 0.015292121427349148
+      }
+    },
+    {
+      "key": "10-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 2.0000700172841905,
+        "log_duration": 0.059380639937053115
+      },
+      "final": {
+        "pitch": 2.1295728375496448,
+        "log_duration": 0.004184103562187236
+      }
+    },
+    {
+      "key": "530-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.0354413380556404,
+        "log_duration": 0.1820189730100359
+      },
+      "final": {
+        "pitch": 0.8719423457213986,
+        "log_duration": 0.0868737960936361
+      }
+    },
+    {
+      "key": "990-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.5592619098484373,
+        "log_duration": 0.21607813719561708
+      },
+      "final": {
+        "pitch": 1.420632114315831,
+        "log_duration": 0.0797800408776963
+      }
+    },
+    {
+      "key": "550-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.6575262039305625,
+        "log_duration": 0.03873720072078424
+      },
+      "final": {
+        "pitch": 1.7630845661243217,
+        "log_duration": 0.13017953150930106
+      }
+    },
+    {
+      "key": "1420-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.4213825924515622,
+        "log_duration": 0.15228161153557318
+      },
+      "final": {
+        "pitch": 2.054214661780292,
+        "log_duration": 0.032022106462372246
+      }
+    },
+    {
+      "key": "320-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.030369000512174,
+        "log_duration": 0.23624682227532956
+      },
+      "final": {
+        "pitch": 2.5606218172624295,
+        "log_duration": 0.07057970038651185
+      }
+    },
+    {
+      "key": "1460-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 3.2426774499499746,
+        "log_duration": 0.3596998021376394
+      },
+      "final": {
+        "pitch": 3.068775987137053,
+        "log_duration": 0.21574704874787098
+      }
+    },
+    {
+      "key": "1320-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.3045702250226714,
+        "log_duration": 0.14158949961020273
+      },
+      "final": {
+        "pitch": 1.135216078384703,
+        "log_duration": 0.005602209892752175
+      }
+    },
+    {
+      "key": "1410-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.106269110139006,
+        "log_duration": 0.033279041409648435
+      },
+      "final": {
+        "pitch": 1.8397869296606943,
+        "log_duration": 0.1130061472774444
+      }
+    },
+    {
+      "key": "60-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.0834910850250707,
+        "log_duration": 0.21696568341231082
+      },
+      "final": {
+        "pitch": 0.8876266843701912,
+        "log_duration": 0.10080470812779518
+      }
+    },
+    {
+      "key": "1190-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.7508613770759691,
+        "log_duration": 0.742616485200466
+      },
+      "final": {
+        "pitch": 1.6519453675019755,
+        "log_duration": 0.5203865931549307
+      }
+    },
+    {
+      "key": "150-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.8457006747617233,
+        "log_duration": 0.1724692748337744
+      },
+      "final": {
+        "pitch": 1.6501068786521664,
+        "log_duration": 1.4482831822704156e-08
+      }
+    },
+    {
+      "key": "1340-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 2.009761752905675,
+        "log_duration": 0.12131028314498504
+      },
+      "final": {
+        "pitch": 2.2799727102957634,
+        "log_duration": 0.043172078835842065
+      }
+    },
+    {
+      "key": "1480-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.432043763795155,
+        "log_duration": 0.0528138572873047
+      },
+      "final": {
+        "pitch": 0.9203747334801655,
+        "log_duration": 0.015415363914349278
+      }
+    },
+    {
+      "key": "420-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.8095487795839822,
+        "log_duration": 0.45286141574763006
+      },
+      "final": {
+        "pitch": 1.418839265144248,
+        "log_duration": 0.28625250099832966
+      }
+    },
+    {
+      "key": "720-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.1770698132299584,
+        "log_duration": 0.5542380270819329
+      },
+      "final": {
+        "pitch": 1.7343599541184251,
+        "log_duration": 0.46089482342812405
+      }
+    },
+    {
+      "key": "540-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 2.915844241594794,
+        "log_duration": 0.26236429188979216
+      },
+      "final": {
+        "pitch": 2.836591237345931,
+        "log_duration": 0.3198513828074736
+      }
+    },
+    {
+      "key": "40-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.5039171794229675,
+        "log_duration": 0.04350576312875898
+      },
+      "final": {
+        "pitch": 1.2257097955679686,
+        "log_duration": 0.11582642470838511
+      }
+    },
+    {
+      "key": "540-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.4074043176011983,
+        "log_duration": 0.061333005907817206
+      },
+      "final": {
+        "pitch": 2.430349473894481,
+        "log_duration": 0.08936939464052518
+      }
+    },
+    {
+      "key": "1430-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.7462739457503549,
+        "log_duration": 0.20269793384146162
+      },
+      "final": {
+        "pitch": 1.7594372538767007,
+        "log_duration": 0.12128254235595293
+      }
+    },
+    {
+      "key": "1380-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.0012392789765867,
+        "log_duration": 0.2566136744775145
+      },
+      "final": {
+        "pitch": 1.5748446641127147,
+        "log_duration": 0.12872404575966012
+      }
+    },
+    {
+      "key": "900-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.786038771641792,
+        "log_duration": 0.42973621283303975
+      },
+      "final": {
+        "pitch": 1.1784180614897202,
+        "log_duration": 0.3051513552789862
+      }
+    },
+    {
+      "key": "1330-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.027840888031319,
+        "log_duration": 0.6065502557501214
+      },
+      "final": {
+        "pitch": 1.4914062506817756,
+        "log_duration": 0.4658062362029787
+      }
+    },
+    {
+      "key": "650-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 0.980070532197985,
+        "log_duration": 0.44384294314111994
+      },
+      "final": {
+        "pitch": 0.9749845395953478,
+        "log_duration": 0.29192690111527764
+      }
+    },
+    {
+      "key": "390-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.47569522748466,
+        "log_duration": 0.06611960139402262
+      },
+      "final": {
+        "pitch": 1.4516557237588525,
+        "log_duration": 0.0730918317462037
+      }
+    },
+    {
+      "key": "630-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.8377224143342201,
+        "log_duration": 0.014359110518407547
+      },
+      "final": {
+        "pitch": 1.4339654255887972,
+        "log_duration": 0.17228502352123742
+      }
+    },
+    {
+      "key": "1160-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.192420116087865,
+        "log_duration": 0.5473711156807752
+      },
+      "final": {
+        "pitch": 2.3223420952087777,
+        "log_duration": 0.45839574460648524
+      }
+    },
+    {
+      "key": "1360-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.7664646708938196,
+        "log_duration": 0.33589847307006515
+      },
+      "final": {
+        "pitch": 1.8056569045149893,
+        "log_duration": 0.1619335108670521
+      }
+    },
+    {
+      "key": "1130-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 2.1824174413191892,
+        "log_duration": 0.29760210781714447
+      },
+      "final": {
+        "pitch": 1.948968945971751,
+        "log_duration": 0.24968875212124697
+      }
+    },
+    {
+      "key": "1150-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.8493032782726178,
+        "log_duration": 0.43395203876811506
+      },
+      "final": {
+        "pitch": 1.6412892407273028,
+        "log_duration": 0.3162448497498658
+      }
+    },
+    {
+      "key": "1340-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.8298916954328397,
+        "log_duration": 0.5477692148848257
+      },
+      "final": {
+        "pitch": 2.040556277462522,
+        "log_duration": 0.39055104798970586
+      }
+    },
+    {
+      "key": "1000-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.39471041012699,
+        "log_duration": 0.6949249842222809
+      },
+      "final": {
+        "pitch": 1.513015802941523,
+        "log_duration": 0.5902764657465442
+      }
+    },
+    {
+      "key": "740-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.6432795552663995,
+        "log_duration": 0.575011422627778
+      },
+      "final": {
+        "pitch": 1.0065974639575475,
+        "log_duration": 0.4405988950444928
+      }
+    },
+    {
+      "key": "420-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 0.8970121155188318,
+        "log_duration": 0.1214142815861452
+      },
+      "final": {
+        "pitch": 1.290374062801086,
+        "log_duration": 0.03541682661138923
+      }
+    },
+    {
+      "key": "600-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.296828372215815,
+        "log_duration": 0.40126258025534023
+      },
+      "final": {
+        "pitch": 2.203984922737475,
+        "log_duration": 0.263266230071717
+      }
+    },
+    {
+      "key": "830-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 2.1685323437262687,
+        "log_duration": 0.06626814787563617
+      },
+      "final": {
+        "pitch": 1.7221822452162805,
+        "log_duration": 0.04606544055811668
+      }
+    },
+    {
+      "key": "190-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 2.0587732403681107,
+        "log_duration": 0.11589092595576123
+      },
+      "final": {
+        "pitch": 2.0823367513163173,
+        "log_duration": 0.19671033269746951
+      }
+    },
+    {
+      "key": "440-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.0313324451628,
+        "log_duration": 0.12579278817492856
+      },
+      "final": {
+        "pitch": 1.4696521937336515,
+        "log_duration": 0.045749634364198766
+      }
+    },
+    {
+      "key": "120-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.12315171119909,
+        "log_duration": 0.09071776862113312
+      },
+      "final": {
+        "pitch": 1.4704468547720433,
+        "log_duration": 0.08044872759512511
+      }
+    },
+    {
+      "key": "1440-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.4471135683823437,
+        "log_duration": 0.6484224981211408
+      },
+      "final": {
+        "pitch": 1.8624405572365053,
+        "log_duration": 0.452754157939506
+      }
+    },
+    {
+      "key": "640-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.272846474337559,
+        "log_duration": 0.469497421312433
+      },
+      "final": {
+        "pitch": 1.283680098089906,
+        "log_duration": 0.3512646442497731
+      }
+    },
+    {
+      "key": "710-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 2.1996996339818167,
+        "log_duration": 0.0010667606493823811
+      },
+      "final": {
+        "pitch": 2.0452184519594656,
+        "log_duration": 0.07296497746580455
+      }
+    },
+    {
+      "key": "1030-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.3201451100380637,
+        "log_duration": 0.1204971954795151
+      },
+      "final": {
+        "pitch": 1.5939778868357322,
+        "log_duration": 0.008888926723346735
+      }
+    },
+    {
+      "key": "240-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.3767159801253026,
+        "log_duration": 0.2712701339808552
+      },
+      "final": {
+        "pitch": 1.4544049144867275,
+        "log_duration": 0.13814799039007797
+      }
+    },
+    {
+      "key": "1270-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.47968594161376,
+        "log_duration": 0.3618400735224663
+      },
+      "final": {
+        "pitch": 1.4819727508759106,
+        "log_duration": 0.23562235625506478
+      }
+    },
+    {
+      "key": "60-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.1769133786477255,
+        "log_duration": 0.19601496732438362
+      },
+      "final": {
+        "pitch": 0.7857146817126177,
+        "log_duration": 0.1323892714441719
+      }
+    },
+    {
+      "key": "460-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 3.2032537505746386,
+        "log_duration": 0.5584225516928849
+      },
+      "final": {
+        "pitch": 2.9534210145662243,
+        "log_duration": 0.3702749276495698
+      }
+    },
+    {
+      "key": "80-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.1120820854036313,
+        "log_duration": 0.27293394784804414
+      },
+      "final": {
+        "pitch": 2.151122581217723,
+        "log_duration": 0.1529746327690651
+      }
+    },
+    {
+      "key": "1070-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.101900566562884,
+        "log_duration": 0.5062172977325927
+      },
+      "final": {
+        "pitch": 1.6378521491631164,
+        "log_duration": 0.3837623487154662
+      }
+    },
+    {
+      "key": "520-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.559995295780559,
+        "log_duration": 0.05701660041582679
+      },
+      "final": {
+        "pitch": 1.5704339360288635,
+        "log_duration": 0.008469420089164625
+      }
+    },
+    {
+      "key": "150-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 2.0706988955303633,
+        "log_duration": 0.1849223341308024
+      },
+      "final": {
+        "pitch": 2.1861758731866012,
+        "log_duration": 0.10068171924302582
+      }
+    },
+    {
+      "key": "690-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.3330750559890192,
+        "log_duration": 0.2603987702418986
+      },
+      "final": {
+        "pitch": 1.376183450955438,
+        "log_duration": 0.20010063639728237
+      }
+    },
+    {
+      "key": "920-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.0645913611818423,
+        "log_duration": 0.3832066691331546
+      },
+      "final": {
+        "pitch": 2.109550732719905,
+        "log_duration": 0.2919785661112191
+      }
+    },
+    {
+      "key": "1050-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.9053500348327872,
+        "log_duration": 0.0021069348304871838
+      },
+      "final": {
+        "pitch": 1.759729746349314,
+        "log_duration": 0.07457323808330818
+      }
+    },
+    {
+      "key": "1260-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.571085857707214,
+        "log_duration": 0.5015023765801989
+      },
+      "final": {
+        "pitch": 1.4552139716715504,
+        "log_duration": 0.33666613412726365
+      }
+    },
+    {
+      "key": "560-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 3.0886475489750937,
+        "log_duration": 0.3828222357911457
+      },
+      "final": {
+        "pitch": 2.597355260156892,
+        "log_duration": 0.2405235465509019
+      }
+    },
+    {
+      "key": "750-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.4072204336945515,
+        "log_duration": 0.3568621298569661
+      },
+      "final": {
+        "pitch": 1.4939747172818443,
+        "log_duration": 0.2237990116498043
+      }
+    },
+    {
+      "key": "870-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.3995942555838186,
+        "log_duration": 0.6030753717921558
+      },
+      "final": {
+        "pitch": 1.654836078548347,
+        "log_duration": 0.40546512248311073
+      }
+    },
+    {
+      "key": "1280-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.9631627737458373,
+        "log_duration": 0.10411081429149194
+      },
+      "final": {
+        "pitch": 1.9440036103126013,
+        "log_duration": 0.029309064533082463
+      }
+    },
+    {
+      "key": "660-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.513111057089963,
+        "log_duration": 0.12219101333229254
+      },
+      "final": {
+        "pitch": 1.2279893087066256,
+        "log_duration": 0.021044356951651633
+      }
+    },
+    {
+      "key": "260-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 0.6684800006401002,
+        "log_duration": 0.07657451106957236
+      },
+      "final": {
+        "pitch": 0.8250394091184586,
+        "log_duration": 0.07999454962196761
+      }
+    },
+    {
+      "key": "120-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.970545115167654,
+        "log_duration": 0.32436199794566756
+      },
+      "final": {
+        "pitch": 1.3327872235906961,
+        "log_duration": 0.24787212708741224
+      }
+    },
+    {
+      "key": "30-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.9854497603842591,
+        "log_duration": 0.24881128980486844
+      },
+      "final": {
+        "pitch": 1.6615616471224892,
+        "log_duration": 0.02366973582798515
+      }
+    },
+    {
+      "key": "610-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.337088629128096,
+        "log_duration": 0.07906279441348962
+      },
+      "final": {
+        "pitch": 1.4448451752050824,
+        "log_duration": 0.08663423334659992
+      }
+    },
+    {
+      "key": "1130-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.6568857699009438,
+        "log_duration": 0.23387935546991345
+      },
+      "final": {
+        "pitch": 1.8191550111320403,
+        "log_duration": 0.03972334102895614
+      }
+    },
+    {
+      "key": "740-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.427726313913079,
+        "log_duration": 0.07906029777585966
+      },
+      "final": {
+        "pitch": 1.502519093786847,
+        "log_duration": 0.009216724408595223
+      }
+    },
+    {
+      "key": "190-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.4422016195575595,
+        "log_duration": 0.037989670205127446
+      },
+      "final": {
+        "pitch": 1.6502603711597876,
+        "log_duration": 0.12763889746681745
+      }
+    },
+    {
+      "key": "1010-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.1920078545254427,
+        "log_duration": 0.5050182142102497
+      },
+      "final": {
+        "pitch": 1.244085476230167,
+        "log_duration": 0.4529457134605708
+      }
+    },
+    {
+      "key": "720-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 0.7273719094873291,
+        "log_duration": 0.184453433248553
+      },
+      "final": {
+        "pitch": 0.6325401252987162,
+        "log_duration": 0.12458236515847698
+      }
+    },
+    {
+      "key": "470-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.5228093033523018,
+        "log_duration": 0.47847818566446376
+      },
+      "final": {
+        "pitch": 1.3136439628053291,
+        "log_duration": 0.3278595721119877
+      }
+    },
+    {
+      "key": "840-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.7418209634994914,
+        "log_duration": 0.254969605797176
+      },
+      "final": {
+        "pitch": 1.4419529627122039,
+        "log_duration": 0.21856518136993897
+      }
+    },
+    {
+      "key": "1400-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.8703904497592398,
+        "log_duration": 0.33908968180801713
+      },
+      "final": {
+        "pitch": 1.916678591317235,
+        "log_duration": 0.19332284242465647
+      }
+    },
+    {
+      "key": "1370-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.9188741257702042,
+        "log_duration": 0.2209751555854904
+      },
+      "final": {
+        "pitch": 1.9740764105487187,
+        "log_duration": 0.129611051273276
+      }
+    },
+    {
+      "key": "1120-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.191603549721997,
+        "log_duration": 0.14710022998326222
+      },
+      "final": {
+        "pitch": 1.3780313073042354,
+        "log_duration": 0.0031396118519970706
+      }
+    },
+    {
+      "key": "280-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.412813155654693,
+        "log_duration": 0.033257219442402786
+      },
+      "final": {
+        "pitch": 1.149317945625766,
+        "log_duration": 0.04834502959657083
+      }
+    },
+    {
+      "key": "180-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.1693767180631465,
+        "log_duration": 0.001089819838033801
+      },
+      "final": {
+        "pitch": 1.4773757364869504,
+        "log_duration": 0.038466379353787605
+      }
+    },
+    {
+      "key": "390-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 2.1194334283167247,
+        "log_duration": 0.2424082273186534
+      },
+      "final": {
+        "pitch": 2.3883930153552577,
+        "log_duration": 0.1889974755789443
+      }
+    },
+    {
+      "key": "1290-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.1024882049251206,
+        "log_duration": 0.1440045677447337
+      },
+      "final": {
+        "pitch": 1.759004620223568,
+        "log_duration": 0.045605398909398964
+      }
+    },
+    {
+      "key": "1060-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.1341543248667867,
+        "log_duration": 0.4041283212067355
+      },
+      "final": {
+        "pitch": 1.3109521916793205,
+        "log_duration": 0.2754936676026962
+      }
+    },
+    {
+      "key": "340-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.271367030310226,
+        "log_duration": 0.042741530189795096
+      },
+      "final": {
+        "pitch": 1.3631309111174177,
+        "log_duration": 0.01796871173029224
+      }
+    },
+    {
+      "key": "980-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.5851908154636176,
+        "log_duration": 0.008464608394007644
+      },
+      "final": {
+        "pitch": 1.6079267324201456,
+        "log_duration": 0.1312301319381839
+      }
+    },
+    {
+      "key": "110-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.882422306982773,
+        "log_duration": 0.2494316297132051
+      },
+      "final": {
+        "pitch": 1.3505881540048676,
+        "log_duration": 0.1839060112664077
+      }
+    },
+    {
+      "key": "70-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.3259383303117052,
+        "log_duration": 0.11807924881477438
+      },
+      "final": {
+        "pitch": 1.1432164995632847,
+        "log_duration": 0.04979774139836923
+      }
+    },
+    {
+      "key": "1210-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.5964566633565986,
+        "log_duration": 0.32245650905533463
+      },
+      "final": {
+        "pitch": 1.820907623810467,
+        "log_duration": 0.1552610316736578
+      }
+    },
+    {
+      "key": "280-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 2.3790704791252226,
+        "log_duration": 0.45479199613002486
+      },
+      "final": {
+        "pitch": 2.014704636844705,
+        "log_duration": 0.33133533823177697
+      }
+    },
+    {
+      "key": "70-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.295902152079176,
+        "log_duration": 0.30474217924643154
+      },
+      "final": {
+        "pitch": 1.3837938809417447,
+        "log_duration": 0.1534875338788253
+      }
+    },
+    {
+      "key": "170-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.622584522004983,
+        "log_duration": 0.3727047884245076
+      },
+      "final": {
+        "pitch": 1.378168968755725,
+        "log_duration": 0.23553762911109688
+      }
+    },
+    {
+      "key": "1450-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.6111630930935863,
+        "log_duration": 0.24317037342149384
+      },
+      "final": {
+        "pitch": 1.3509478431133455,
+        "log_duration": 0.1992923672494391
+      }
+    },
+    {
+      "key": "520-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 3.165888307833761,
+        "log_duration": 0.6289541418016391
+      },
+      "final": {
+        "pitch": 2.9645292115842516,
+        "log_duration": 0.4557413012059248
+      }
+    },
+    {
+      "key": "130-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.3013245619049862,
+        "log_duration": 0.3156951883054959
+      },
+      "final": {
+        "pitch": 1.3448380534691382,
+        "log_duration": 0.1757136828599637
+      }
+    },
+    {
+      "key": "910-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 0.8999596342473698,
+        "log_duration": 0.295235542811652
+      },
+      "final": {
+        "pitch": 1.2759217720579774,
+        "log_duration": 0.2590142793773338
+      }
+    },
+    {
+      "key": "1450-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.3705055598287528,
+        "log_duration": 0.062196144324861535
+      },
+      "final": {
+        "pitch": 1.0658951990940033,
+        "log_duration": 0.08889408934929044
+      }
+    },
+    {
+      "key": "1060-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.7558999269615454,
+        "log_duration": 0.0907136421390855
+      },
+      "final": {
+        "pitch": 1.5767654590007787,
+        "log_duration": 0.028403120437827223
+      }
+    },
+    {
+      "key": "770-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 1.663384181483714,
+        "log_duration": 0.002757449474667162
+      },
+      "final": {
+        "pitch": 1.318939282911081,
+        "log_duration": 0.07143647394473973
+      }
+    },
+    {
+      "key": "640-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 3.053484623401407,
+        "log_duration": 0.35124941927166375
+      },
+      "final": {
+        "pitch": 3.1780917875320527,
+        "log_duration": 0.3061879271405439
+      }
+    },
+    {
+      "key": "850-MALE",
+      "voice": "bento",
+      "base": {
+        "pitch": 2.1060114233710134,
+        "log_duration": 0.03361664531837816
+      },
+      "final": {
+        "pitch": 1.59122796922644,
+        "log_duration": 0.07145899850153814
+      }
+    },
+    {
+      "key": "880-FEMALE",
+      "voice": "luma",
+      "base": {
+        "pitch": 1.7653141628634301,
+        "log_duration": 0.15308399117432758
+      },
+      "final": {
+        "pitch": 1.8248060067839158,
+        "log_duration": 0.04140022588167369
+      }
+    }
+  ]
+}

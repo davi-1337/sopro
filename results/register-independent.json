@@ -1,0 +1,22 @@
+{
+  "luma_alegre": {
+    "human_median_st": 4.4783251483986675,
+    "teacher_control_st": 0.21487972796288304,
+    "fused_control_st": 2.1615590439535204
+  },
+  "luma_triste": {
+    "human_median_st": -1.7222389542774295,
+    "teacher_control_st": -0.22398257040839406,
+    "fused_control_st": -1.2727620391167187
+  },
+  "bento_alegre": {
+    "human_median_st": 10.103652360365516,
+    "teacher_control_st": -1.6759203467352861,
+    "fused_control_st": 1.576875713778239
+  },
+  "bento_triste": {
+    "human_median_st": 2.3493683945468575,
+    "teacher_control_st": -1.8853012581559945,
+    "fused_control_st": 1.0789674987360018
+  }
+}

@@ -11,7 +11,7 @@ import numpy as np
 import soundfile as sf
 
 from .acoustic import RATE, VOICES, Acoustic, trim
-from .emotion import EMOTIONS, MODES, classify, expression, pause
+from .emotion import EMOTIONS, MODES, expression, interpretations, pause
 from .prosody import windows
 from .text import chunks, normalize
 
@@ -21,8 +21,13 @@ ROOT = Path(__file__).resolve().parent.parent
 def resolve_model():
     from huggingface_hub import hf_hub_download
 
-    manifest = json.loads((ROOT / "release.json").read_text())
-    path = ROOT / "artifacts" / "sopro.onnx"
+    bundled = (ROOT / "sopro.json").is_file()
+    manifest = json.loads(
+        (ROOT / ("sopro.json" if bundled else "release.json")).read_text()
+    )
+    path = ROOT / "sopro.onnx" if bundled else ROOT / "artifacts" / "sopro.onnx"
+    if bundled and not path.is_file():
+        raise ValueError("Falta sopro.onnx na cópia local do Hugging Face.")
     if not path.is_file():
         path = Path(
             hf_hub_download(
@@ -44,15 +49,17 @@ def wav(x):
 
 
 def join(waves, emotion="natural", speed=1.0):
-    previous = ""
+    previous, previous_mood = "", emotion
     parts = []
-    for text, x in waves:
+    for text, x, *mood in waves:
         if parts:
             parts.append(
-                np.zeros(round(RATE * pause(previous, emotion) / speed), np.float32)
+                np.zeros(
+                    round(RATE * pause(previous, previous_mood) / speed), np.float32
+                )
             )
         parts.append(trim(x))
-        previous = text
+        previous, previous_mood = text, (mood[0] if mood else emotion)
     if not parts:
         raise ValueError("Texto vazio.")
     y = np.concatenate(parts)
@@ -125,14 +132,8 @@ class Sopro:
             return render(t, voice, speed, emotion)
         return join(
             (
-                (
-                    s,
-                    self.segment(
-                        s, voice, speed, classify(s) if emotion == "auto" else emotion
-                    ),
-                )
-                for s in pieces
+                (s, self.segment(s, voice, speed, mood), mood)
+                for s, mood in interpretations(pieces, emotion)
             ),
-            emotion,
-            speed,
+            speed=speed,
         )

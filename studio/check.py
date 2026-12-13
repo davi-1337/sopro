@@ -75,6 +75,8 @@ def check(page, args):
     for model in ("expressivo", "conversa"):
         page.locator(f"input[value={model}]:enabled").wait_for(state="attached")
     assert page.locator("#setup").is_hidden()
+    assert page.locator("input[value=expressivo]").is_checked()
+    page.locator("input[value=sopro]").check()
     for width, height in [(390, 844), (320, 640), (780, 980), (1366, 768), (1440, 900)]:
         page.set_viewport_size({"width": width, "height": height})
         assert page.evaluate("document.documentElement.scrollWidth === innerWidth")

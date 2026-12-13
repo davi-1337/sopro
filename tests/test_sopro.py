@@ -109,3 +109,85 @@ def test_release():
     assert np.isfinite(male).all() and np.isfinite(female).all()
     assert not np.array_equal(female, male)
     assert len(s.speak("Hoje eu trouxe flores pra você.", speed=1.2)) < len(female)
+
+
+@pytest.mark.parametrize("limit", [165, 205])
+def test_exact_length_group(limit):
+    from sopro.expressive import groups
+
+    text = "a" * (limit - 1) + "."
+    assert list(groups(text, limit)) == [text]
+    assert list(groups(text + " Oi!", limit)) == [text, "Oi!"]
+
+
+def test_auto_pause_and_offline(monkeypatch):
+    from huggingface_hub.errors import LocalEntryNotFoundError
+
+    from sopro import emotion, semantic
+
+    attempts = []
+
+    def missing(text):
+        attempts.append(text)
+        raise LocalEntryNotFoundError("offline")
+
+    monkeypatch.setattr(semantic, "route", missing)
+    monkeypatch.setattr(
+        emotion, "lexical", lambda s: "triste" if s == "Foi." else "alegre"
+    )
+    engine = Sopro()
+    monkeypatch.setattr(engine, "segment", lambda *args: np.ones(4800, np.float32))
+    audio = engine.speak("Foi. Oi!", emotion="auto")
+    assert attempts == ["Foi."]
+    assert len(audio) == 9600 + round(RATE * emotion.pause("Foi.", "triste"))
+
+
+def test_joint_register():
+    from train.emotional import centers
+
+    acted = np.array([10.0, 2.4])
+    reference = np.array([-1.7, -1.9])
+    initial = centers(acted, reference, independent=True)
+    calibrated = centers(acted, reference)
+    assert initial[0] - initial[1] < 1.0
+    assert calibrated[0] - calibrated[1] > 3.0
+    assert max(abs(calibrated)) <= 2.25
+    assert np.allclose(centers(acted[::-1], reference[::-1]), calibrated[::-1])
+
+
+def test_bundle_integrity(tmp_path, monkeypatch):
+    import hashlib
+
+    from sopro import engine
+
+    monkeypatch.setattr(engine, "ROOT", tmp_path)
+    graph = tmp_path / "sopro.onnx"
+    graph.write_bytes(b"sample")
+    manifest = {"sha256": hashlib.sha256(graph.read_bytes()).hexdigest()}
+    (tmp_path / "sopro.json").write_text(json.dumps(manifest))
+    assert engine.resolve_model() == graph
+    graph.write_bytes(b"corrupt")
+    with pytest.raises(ValueError, match="difere"):
+        engine.resolve_model()
+    graph.unlink()
+    with pytest.raises(ValueError, match="Falta"):
+        engine.resolve_model()
+
+
+def test_evaluation_texts_are_separate():
+    from bench.contrast import HOLDOUT, TEXTS
+    from bench.score import load_prompts
+    from bench.score import normalize as normalize_reference
+
+    rows = [
+        json.loads(row)
+        for f in ("train/utterances.jsonl", "train/affect.jsonl")
+        for row in Path(f).read_text().splitlines()
+    ]
+    training = {normalize_reference(r["text"]) for r in rows}
+    test = {normalize_reference(r["text"]) for r in load_prompts("test")}
+    contrast = {normalize_reference(s) for s in TEXTS}
+    held = {normalize_reference(s) for s in HOLDOUT}
+    assert len(held) == 6
+    assert not held.intersection(test | training | contrast)
+    assert not test.intersection(training)

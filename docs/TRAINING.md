@@ -101,3 +101,57 @@ Os pesos de Qwen3-TTS e VoxCPM2 permanecem inalterados. As políticas,
 o grafo modificado e os controles prosódicos do Sopro são os artefatos
 deste projeto. O [levantamento de modelos](models.md) e o [experimento de
 vocoder](../lab/CHATTERBOX.md) detalham as opções avaliadas.
+
+## A frase é a mesma. A intenção muda.
+
+No primeiro ajuste, limitar cada deslocamento de registro separadamente quase
+apagou a diferença entre alegria e tristeza do Bento. Os dois registros
+masculinos medidos no emoUERJ estavam acima do neutro. A versão publicada
+separa o ponto médio do par e a distância entre as duas emoções. Em semitons,
+sejam H os deslocamentos humanos por ator agregados pela mediana e T as médias
+das curvas de controle derivadas do Qwen. Os índices a e t indicam alegre e triste.
+
+```text
+d = 0,7 × clip(Ha − Ht, ±5) + 0,3 × (Ta − Tt)
+h = clip(d / 2, ±2)
+m = clip(0,7 × média(H) + 0,3 × média(T), ±(2,25 − |h|))
+alegre = clip(curva_a − Ta + m + h, ±2,5)
+triste = clip(curva_t − Tt + m − h, ±2,5)
+```
+
+O grafo limita a soma desse perfil externo e da correção residual a ±3 semitons.
+Os limites são escolhas de engenharia. Nessa fonte, frases e emoções se
+confundem e há apenas três atores de calibração por categoria. As medidas de
+F0 não avaliam a capacidade de comunicar uma emoção a ouvintes.
+
+Depois das duas receitas de treino, rode os diagnósticos na raiz.
+
+```sh
+sh bench/interpretation.sh
+sh bench/takes.sh
+```
+
+O primeiro compara a calibração independente e a conjunta nas seis frases de
+desenvolvimento e nas seis reservadas de [contrast.py](../bench/contrast.py).
+Cada conjunto gera 36 leituras por versão. Usamos a mediana das seis diferenças
+pareadas de F0 mediana em semitons, separadamente por voz. A interpretação
+natural permite verificar também o centro da voz. As opções maiores participam
+apenas do diagnóstico de desenvolvimento. O Qwen recebe a mesma semente por
+texto. No Conversa, a semente inclui a emoção, como na aplicação. Use uma
+pasta de trabalho limpa ao alterar o protocolo, pois os WAVs são reutilizados.
+
+O segundo compara uma leitura com a seleção de uma entre três em Expressivo.
+Mantemos o texto, o timbre e a instrução. As sementes são 3100 + índice
+da frase, mais 0, 1000 ou 2000. A leitura inicial vem de `runs/expressivo`.
+O [custo](../train/policy.py) soma 33% de CER, 28% de WER, 14% de distância
+de extensão e movimento de F0, 15% de excesso de pausa e 10% de penalidade
+por duração, com limites em cada termo. Whisper Small participa da escolha,
+enquanto o Turbo reavalia o texto da leitura escolhida. São reconhecedores
+da mesma família. O modo adicional demanda até três sínteses por frase.
+
+Para reconstruir o [relatório em PDF](../paper/sopro.pdf), use macOS com
+Georgia e Arial instaladas e os resultados acima em `results/`.
+
+```sh
+uv run --no-project --python 3.12 --with reportlab python paper/report.py
+```

@@ -1,0 +1,242 @@
+[
+  {
+    "voice": "luma",
+    "id": "test01",
+    "seconds": 1.80875,
+    "elapsed": 2.938924957999916
+  },
+  {
+    "voice": "luma",
+    "id": "test02",
+    "seconds": 5.087791666666667,
+    "elapsed": 1.7969707079992077
+  },
+  {
+    "voice": "luma",
+    "id": "test03",
+    "seconds": 4.438541666666667,
+    "elapsed": 1.5561484159998145
+  },
+  {
+    "voice": "luma",
+    "id": "test04",
+    "seconds": 3.8890833333333332,
+    "elapsed": 1.2888131250001607
+  },
+  {
+    "voice": "luma",
+    "id": "test05",
+    "seconds": 2.761416666666667,
+    "elapsed": 0.9415806670003803
+  },
+  {
+    "voice": "luma",
+    "id": "test06",
+    "seconds": 4.608333333333333,
+    "elapsed": 1.496991541999705
+  },
+  {
+    "voice": "luma",
+    "id": "test07",
+    "seconds": 5.076666666666667,
+    "elapsed": 1.6261042500000258
+  },
+  {
+    "voice": "luma",
+    "id": "test08",
+    "seconds": 4.769041666666666,
+    "elapsed": 1.4883391250004934
+  },
+  {
+    "voice": "luma",
+    "id": "test09",
+    "seconds": 7.568583333333334,
+    "elapsed": 2.3238775419995363
+  },
+  {
+    "voice": "luma",
+    "id": "test10",
+    "seconds": 4.608416666666667,
+    "elapsed": 1.5024095829994621
+  },
+  {
+    "voice": "luma",
+    "id": "test11",
+    "seconds": 3.1686666666666667,
+    "elapsed": 1.056287959000656
+  },
+  {
+    "voice": "luma",
+    "id": "test12",
+    "seconds": 6.448416666666667,
+    "elapsed": 2.0521995420003805
+  },
+  {
+    "voice": "luma",
+    "id": "test13",
+    "seconds": 4.928458333333333,
+    "elapsed": 1.5695265829999698
+  },
+  {
+    "voice": "luma",
+    "id": "test14",
+    "seconds": 1.9598333333333333,
+    "elapsed": 0.6679736670002967
+  },
+  {
+    "voice": "luma",
+    "id": "test15",
+    "seconds": 4.12825,
+    "elapsed": 1.3349077500006388
+  },
+  {
+    "voice": "luma",
+    "id": "test16",
+    "seconds": 4.8490416666666665,
+    "elapsed": 1.530081250000876
+  },
+  {
+    "voice": "luma",
+    "id": "test17",
+    "seconds": 4.928958333333333,
+    "elapsed": 1.60524308299955
+  },
+  {
+    "voice": "luma",
+    "id": "test18",
+    "seconds": 6.688416666666667,
+    "elapsed": 2.087867582999934
+  },
+  {
+    "voice": "luma",
+    "id": "test19",
+    "seconds": 9.088166666666666,
+    "elapsed": 3.0839116669994837
+  },
+  {
+    "voice": "luma",
+    "id": "test20",
+    "seconds": 4.608416666666667,
+    "elapsed": 1.573651916000017
+  },
+  {
+    "voice": "bento",
+    "id": "test01",
+    "seconds": 2.3684166666666666,
+    "elapsed": 0.8376466249992518
+  },
+  {
+    "voice": "bento",
+    "id": "test02",
+    "seconds": 5.087916666666667,
+    "elapsed": 1.7265448749994903
+  },
+  {
+    "voice": "bento",
+    "id": "test03",
+    "seconds": 4.203541666666666,
+    "elapsed": 1.551859458000763
+  },
+  {
+    "voice": "bento",
+    "id": "test04",
+    "seconds": 3.9589583333333334,
+    "elapsed": 1.343812916999923
+  },
+  {
+    "voice": "bento",
+    "id": "test05",
+    "seconds": 3.39975,
+    "elapsed": 1.237410708000425
+  },
+  {
+    "voice": "bento",
+    "id": "test06",
+    "seconds": 4.609,
+    "elapsed": 1.5586744579995866
+  },
+  {
+    "voice": "bento",
+    "id": "test07",
+    "seconds": 5.488416666666667,
+    "elapsed": 1.6621532499993918
+  },
+  {
+    "voice": "bento",
+    "id": "test08",
+    "seconds": 1.1641666666666666,
+    "elapsed": 0.41835995800011005
+  },
+  {
+    "voice": "bento",
+    "id": "test09",
+    "seconds": 5.795875,
+    "elapsed": 1.7600231249998615
+  },
+  {
+    "voice": "bento",
+    "id": "test10",
+    "seconds": 3.808333333333333,
+    "elapsed": 1.2144549579998056
+  },
+  {
+    "voice": "bento",
+    "id": "test11",
+    "seconds": 3.16925,
+    "elapsed": 0.9942463749994204
+  },
+  {
+    "voice": "bento",
+    "id": "test12",
+    "seconds": 6.521166666666667,
+    "elapsed": 1.9739242499999818
+  },
+  {
+    "voice": "bento",
+    "id": "test13",
+    "seconds": 5.152708333333333,
+    "elapsed": 1.5737037499993676
+  },
+  {
+    "voice": "bento",
+    "id": "test14",
+    "seconds": 1.47025,
+    "elapsed": 0.502815042000293
+  },
+  {
+    "voice": "bento",
+    "id": "test15",
+    "seconds": 4.192625,
+    "elapsed": 1.2891959999997198
+  },
+  {
+    "voice": "bento",
+    "id": "test16",
+    "seconds": 3.4794583333333335,
+    "elapsed": 1.107002249999823
+  },
+  {
+    "voice": "bento",
+    "id": "test17",
+    "seconds": 4.688666666666666,
+    "elapsed": 1.4892992089999098
+  },
+  {
+    "voice": "bento",
+    "id": "test18",
+    "seconds": 10.048416666666666,
+    "elapsed": 3.361880834000658
+  },
+  {
+    "voice": "bento",
+    "id": "test19",
+    "seconds": 6.368541666666666,
+    "elapsed": 2.0204342500001076
+  },
+  {
+    "voice": "bento",
+    "id": "test20",
+    "seconds": 4.6883333333333335,
+    "elapsed": 1.5114859579998665
+  }
+]

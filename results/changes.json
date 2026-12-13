@@ -1,0 +1,26 @@
+{
+  "split": "test",
+  "paired_prompts": 20,
+  "voices": [
+    "luma",
+    "bento"
+  ],
+  "draws": 10000,
+  "seed": 2026,
+  "after_minus_before": {
+    "wer": {
+      "delta": -0.00211864406779661,
+      "percentile_95": [
+        -0.006818181818181818,
+        0.0
+      ]
+    },
+    "cer": {
+      "delta": 0.0009881422924901185,
+      "percentile_95": [
+        0.0,
+        0.0031446540880503146
+      ]
+    }
+  }
+}
